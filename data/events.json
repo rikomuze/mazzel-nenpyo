@@ -9612,7 +9612,15 @@
         "ライブ"
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n大宮ソニックシティ 大ホール",
-      "img": []
+      "img": [
+        "images/2026-12-01-e549.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2127725097922507096"
+        }
+      ]
     },
     {
       "id": "e550",
@@ -9621,8 +9629,16 @@
       "k": [
         "ライブ"
       ],
-      "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nGメッセ群馬",
-      "img": []
+      "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nGメッセ群馬 展示ホールA・B",
+      "img": [
+        "images/2026-12-03-e550.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2128448823219626091"
+        }
+      ]
     },
     {
       "id": "e551",
@@ -9632,7 +9648,15 @@
         "ライブ"
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n宇都宮市文化会館 大ホール",
-      "img": []
+      "img": [
+        "images/2026-12-04-e551.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2128812421775229175"
+        }
+      ]
     },
     {
       "id": "e552",
@@ -10092,11 +10116,17 @@
         "出演"
       ],
       "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン2 第3回 FOD配信（声優・タップダンス）",
-      "img": [],
+      "img": [
+        "images/2026-11-02-d108.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2116003640213492135"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2127583647889076232"
         }
       ]
     },
@@ -11465,7 +11495,9 @@
         "出演"
       ],
       "t": "NHK総合「Venue101」\n23:00〜23:30",
-      "img": [],
+      "img": [
+        "images/2026-11-28-e682.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
@@ -11481,11 +11513,17 @@
         "出演"
       ],
       "t": "NHK広島「ひろしま コイらじ」\nNAOYA・RAN 出演（17:05〜17:55）",
-      "img": [],
+      "img": [
+        "images/2026-11-24-e683.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2124699098553176132"
+        },
+        {
+          "name": "NHK広島公式X",
+          "url": "https://x.com/nhk_hiroshima/status/2125061859825033269"
         }
       ],
       "m": [
@@ -11545,7 +11583,9 @@
         "出演"
       ],
       "t": "MUSIC ON! TV (エムオン!) 「M-ON! SPECIAL 『MAZZEL SWITCH』」\n23:00〜24:00",
-      "img": [],
+      "img": [
+        "images/2026-11-26-e686.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
@@ -11554,6 +11594,10 @@
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2125171246635905502"
+        },
+        {
+          "name": "MUSIC ON! TV公式X",
+          "url": "https://x.com/i/status/2125514835131773204"
         }
       ]
     },
@@ -11605,6 +11649,81 @@
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2126298493539250515"
         }
+      ]
+    },
+    {
+      "id": "e690",
+      "d": "2026-12-03",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン2 第3回 地上波放送（25:25〜26:25）",
+      "img": [
+        "images/2026-12-03-e690.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2127257946904305838"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2127583647889076232"
+        }
+      ]
+    },
+    {
+      "id": "e691",
+      "d": "2027-02-20",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "「ユニ春！ライブ 2027」\nユニバーサル・スタジオ・ジャパン グラマシーパーク特設会場",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2127991149516173409"
+        }
+      ]
+    },
+    {
+      "id": "e692",
+      "d": "2026-12-01",
+      "e": null,
+      "k": [
+        "記録"
+      ],
+      "t": "「Only You」MV 12,345,678回再生",
+      "img": [
+        "images/2026-12-01-e692.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2127739868789023144"
+        }
+      ]
+    },
+    {
+      "id": "e693",
+      "d": "2026-12-09",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「DayDay.」\nEIKI 生出演",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2128805733626216823"
+        }
+      ],
+      "m": [
+        "EIKI"
       ]
     }
   ]
