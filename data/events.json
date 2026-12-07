@@ -3386,9 +3386,14 @@
       ],
       "t": "「D.U.N.K. Showcase in K-Arena Yokohama」DAY2",
       "img": [
+        "images/2025-01-13-e190-2.jpg",
         "images/2025-01-13-e190.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1878790487118914017"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/3705/"
@@ -3695,6 +3700,10 @@
       "src": [
         {
           "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1903732856171663628"
+        },
+        {
+          "name": "公式X",
           "url": "https://x.com/mazzel_official/status/1902587153537765754"
         }
       ],
@@ -3736,6 +3745,12 @@
       "t": "「The Performance」",
       "img": [
         "images/2025-03-29-e206.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1905972918322188696"
+        }
       ]
     },
     {
@@ -3761,6 +3776,12 @@
       "img": [
         "images/2025-04-04-e208.jpg",
         "images/2025-04-04-e208-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1908029266933043344"
+        }
       ]
     },
     {
@@ -3775,6 +3796,10 @@
         "images/2025-04-05-e609.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1908424083760411117"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/1891744767702102248"
@@ -3794,6 +3819,12 @@
       "t": "TOKYO MX「音ボケPOPS」",
       "img": [
         "images/2025-04-06-e209.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1908724827210584385"
+        }
       ],
       "m": [
         "RYUKI",
@@ -3833,8 +3864,14 @@
         "出演"
       ],
       "t": "tbc東北放送「ひるまでウォッチン！」第2部",
-      "img": [],
+      "img": [
+        "images/2025-04-09-e213.jpg"
+      ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1909805172102250604"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4261/"
@@ -4074,6 +4111,12 @@
       "img": [
         "images/2025-04-19-e227.jpg",
         "images/2025-04-19-e227-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1913512982237352401"
+        }
       ]
     },
     {
@@ -4170,6 +4213,10 @@
         "images/2025-05-03-e237-v2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1918622729156059390"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/4110/"
@@ -4272,6 +4319,12 @@
       "t": "NHK「沼にハマってきいてみた」",
       "img": [
         "images/2025-05-17-e249.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1923723162757546108"
+        }
       ]
     },
     {
@@ -4286,6 +4339,10 @@
         "images/2025-05-20-e244.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1924827813896716689"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4392/"
@@ -4304,6 +4361,10 @@
         "images/2025-05-24-e255.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1926234586675024338"
+        },
         {
           "name": "Wikipedia",
           "url": "https://ja.wikipedia.org/wiki/MAZZEL"
