@@ -5286,9 +5286,14 @@
       ],
       "t": "TBS「オールスター感謝祭’25秋」\nEIKI 赤坂5丁目ミニマラソン出場",
       "img": [
-        "images/2025-10-04-e618.jpg"
+        "images/2025-10-04-e618.jpg",
+        "images/2025-10-04-e618-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1974487695096451309"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4638/"
@@ -5333,6 +5338,12 @@
       "t": "「Lemino MUSIC FES」",
       "img": [
         "images/2025-10-06-e327.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1975152345995686327"
+        }
       ]
     },
     {
@@ -5357,9 +5368,18 @@
       ],
       "t": "「TGC 北九州 2025」",
       "img": [
-        "images/2025-10-12-e330.jpg"
+        "images/2025-10-12-e330.jpg",
+        "images/2025-10-11-e330-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1976953844686057509"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1977289141017797099"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4543/"
@@ -5380,6 +5400,12 @@
       "t": "「HIROSHIMA CONTI-NeW FeS 2025」",
       "img": [
         "images/2025-10-12-e329.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1977308824739647870"
+        }
       ]
     },
     {
@@ -5392,6 +5418,12 @@
       "t": "TBS「ラヴィット！」",
       "img": [
         "images/2025-10-16-e331.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1978667749585907995"
+        }
       ],
       "m": [
         "NAOYA",
@@ -5502,7 +5534,18 @@
       ],
       "t": "「めざましライブ2025」",
       "img": [
-        "images/2025-10-22-e338.jpg"
+        "images/2025-10-22-e338.jpg",
+        "images/2025-10-22-e338-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1980982050950979722"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1981308314337321035"
+        }
       ]
     },
     {
