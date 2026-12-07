@@ -11745,6 +11745,29 @@
           "url": "https://x.com/MTV_JAPAN/status/2127236176637526252"
         }
       ]
+    },
+    {
+      "id": "e695",
+      "d": "2026-12-06",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "EIKI 25歳の誕生日",
+      "img": [
+        "images/2026-12-06-e695.jpg",
+        "images/2026-12-06-e695-2.jpg",
+        "images/2026-12-06-e695-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2129229324226351547"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
     }
   ]
 }
