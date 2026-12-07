@@ -7989,6 +7989,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2073302085278564649"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5450/"
         }
@@ -8029,6 +8033,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2073286739062579674"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5443/"
         },
@@ -8047,9 +8055,18 @@
       ],
       "t": "「BEAT AX -SUMMER EDITION 2026-」",
       "img": [
-        "images/2026-07-10-e487.jpg"
+        "images/2026-07-10-e487.jpg",
+        "images/2026-07-10-e487-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2075557364095467733"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2077683017724899408"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5378/"
@@ -8065,9 +8082,23 @@
       ],
       "t": "TBS「音楽の日2026」",
       "img": [
-        "images/2026-07-18-e485-v2.jpg"
+        "images/2026-07-18-e485-v2.jpg",
+        "images/2026-07-18-e485-2.jpg",
+        "images/2026-07-18-e485-3.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2078457865631940938"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2079842595283607606"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2080966046408946009"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5455/"
@@ -8086,6 +8117,10 @@
         "images/2026-07-18-e633.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2078320627430437041"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2078097146986090674"
@@ -8108,6 +8143,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2079730498608529867"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5481/"
         }
@@ -8128,6 +8167,10 @@
         "images/2026-07-21-e489.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2079402919854825787"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5485/"
@@ -8194,6 +8237,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2083820359133155681"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5098/"
         }
@@ -8208,9 +8255,14 @@
       ],
       "t": "日本テレビ「ZIP!」",
       "img": [
+        "images/2026-08-04-e493-2.jpg",
         "images/2026-08-04-e493.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2084838900649107742"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5507/"
@@ -8258,6 +8310,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2086385066629009709"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5440/"
         }
@@ -8290,8 +8346,14 @@
         "出演"
       ],
       "t": "フジテレビ「ノンストップ！」",
-      "img": [],
+      "img": [
+        "images/2026-08-13-e498.jpg"
+      ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2087758306769350729"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5519/"
@@ -10214,7 +10276,20 @@
         "出演"
       ],
       "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン2 第1回 地上波放送",
-      "img": []
+      "img": [
+        "images/2026-07-08-d106.jpg",
+        "images/2026-07-08-d106-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2075070270310904156"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2075070446031303118"
+        }
+      ]
     },
     {
       "id": "d107",
