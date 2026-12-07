@@ -3420,6 +3420,12 @@
       "t": "「VS. 超特急」",
       "img": [
         "images/2024-11-04-e177.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1853406566973874232"
+        }
       ]
     },
     {
@@ -4452,6 +4458,10 @@
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/1913142958360060022"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1913836770653086168"
         }
       ]
     },
@@ -7019,12 +7029,17 @@
       ],
       "t": "「BANQUET BANG」MV公開",
       "img": [
-        "images/2026-02-02-e391-mv.jpg"
+        "images/2026-02-02-e391-mv.jpg",
+        "images/2026-02-02-e391-2.jpg"
       ],
       "src": [
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=KmWhrWESKPU"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2022885327925580044"
         }
       ]
     },
@@ -7124,6 +7139,12 @@
       "t": "デビュー1000日",
       "img": [
         "images/2026-02-09-e398.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2020695906035933417"
+        }
       ]
     },
     {
@@ -8695,7 +8716,14 @@
       ],
       "t": "MAZZEL 1st Arena Tour\n“Shall we hit the Banquet?”\n国立代々木競技場 第一体育館 DAY2",
       "img": [
-        "images/2026-06-07-e477-v2.jpg"
+        "images/2026-06-07-e477-v2.jpg",
+        "images/2026-06-07-e477-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2064226953117438142"
+        }
       ]
     },
     {
@@ -13471,6 +13499,1202 @@
       ],
       "m": [
         "TAKUTO"
+      ]
+    },
+    {
+      "id": "e724",
+      "d": "2023-06-05",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "映画『リトル・マーメイド』試写",
+      "img": [
+        "images/2023-06-05-e724.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1665644040258310148"
+        }
+      ]
+    },
+    {
+      "id": "e725",
+      "d": "2023-09-04",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "LIL LEAGUE from EXILE TRIBE とTikTokコラボ\nNAOYA・RYUKI",
+      "img": [
+        "images/2023-09-04-e725.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1698625978850017604"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e726",
+      "d": "2023-09-09",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『Carnival』発売記念オンライントークイベント",
+      "img": [
+        "images/2023-09-09-e726.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1700479172911742983"
+        }
+      ]
+    },
+    {
+      "id": "e727",
+      "d": "2023-09-17",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『ディズニー・オン・アイス 2023「100 Years of Wonder」』",
+      "img": [
+        "images/2023-09-17-e727.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1703375748214731165"
+        }
+      ]
+    },
+    {
+      "id": "e728",
+      "d": "2023-11-08",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "映画『マーベルズ』試写",
+      "img": [
+        "images/2023-11-08-e728.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1722218658762506367"
+        }
+      ]
+    },
+    {
+      "id": "e729",
+      "d": "2023-12-11",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "「東京コミコン2023」",
+      "img": [
+        "images/2023-12-11-e729.jpg",
+        "images/2023-12-11-e729-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1734151040704930083"
+        }
+      ]
+    },
+    {
+      "id": "e730",
+      "d": "2024-09-21",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "フジテレビ「MUSIC FAIR」",
+      "img": [
+        "images/2024-09-21-e730.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1837424027066916901"
+        }
+      ]
+    },
+    {
+      "id": "e731",
+      "d": "2024-11-03",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "Lucky FM「レバレジーズ presents MUSIC COUNTDOWN 10＆10」\nSEITO・RYUKI 出演",
+      "img": [
+        "images/2024-11-03-e731.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1852991667856650627"
+        }
+      ],
+      "m": [
+        "SEITO",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e732",
+      "d": "2024-12-05",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "NACK5「エネクル presents まいにちザキヤマ」\nKAIRYU・RYUKI 出演",
+      "img": [
+        "images/2024-12-05-e732.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1864596071093272661"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e733",
+      "d": "2024-12-14",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FMヨコハマ「startline」\nNAOYA・RAN ゲスト出演",
+      "img": [
+        "images/2024-12-14-e733.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1867904332336893974"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "RAN"
+      ]
+    },
+    {
+      "id": "e734",
+      "d": "2025-02-08",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "NHK総合「第6回全日本ブレイキン選手権」\nSEITO コメント出演「踊ろう、あなたらしく。」",
+      "img": [
+        "images/2025-02-08-e734.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1890247011074732364"
+        }
+      ],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e735",
+      "d": "2025-04-09",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "tbc東北放送「GOGOはみみこい ラジオな気分」\nRYUKI・HAYATO 出演",
+      "img": [
+        "images/2025-04-09-e735.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1909861529102827766"
+        }
+      ],
+      "m": [
+        "RYUKI",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e736",
+      "d": "2025-04-09",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "Date fm「RAD 〜Radio All Day」\nRYUKI・HAYATO 出演",
+      "img": [
+        "images/2025-04-09-e736.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1909874658444554422"
+        }
+      ],
+      "m": [
+        "RYUKI",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e737",
+      "d": "2025-04-10",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "Date fm「SOUND GENIC」\nRYUKI・HAYATO 出演",
+      "img": [
+        "images/2025-04-10-e737.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1910202939328651688"
+        }
+      ],
+      "m": [
+        "RYUKI",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e738",
+      "d": "2025-04-10",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "ZIP-FM「palette」\nNAOYA・EIKI 出演",
+      "img": [
+        "images/2025-04-10-e738.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1910304301567590634"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e739",
+      "d": "2025-04-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM大阪「LOVE FLAP」\nKAIRYU・SEITO 出演",
+      "img": [
+        "images/2025-04-17-e739.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1912727468009824722"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e740",
+      "d": "2025-04-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "CBCラジオ「酒井直斗のラジノート」\nNAOYA・EIKI インタビュー出演",
+      "img": [
+        "images/2025-04-17-e740.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1912752822619410580"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e741",
+      "d": "2025-04-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "Kiss FM KOBE「Kiss Music Presenter」\nKAIRYU・SEITO 出演",
+      "img": [
+        "images/2025-04-17-e741.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1912789880888840687"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e742",
+      "d": "2025-04-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM802「EVENING TAP」\nKAIRYU・SEITO 出演",
+      "img": [
+        "images/2025-04-17-e742.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1912851917589692696"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e743",
+      "d": "2025-04-18",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM802「BRIGHT MORNING」\nKAIRYU・SEITO 出演",
+      "img": [
+        "images/2025-04-18-e743.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1913085162826637370"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e744",
+      "d": "2025-04-29",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "NHK-FM「世界に羽ばたけ！ボーイズグループ三昧 リターンズ」\nNAOYA・SEITO・TAKUTO 出演",
+      "img": [
+        "images/2025-04-29-e744.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1917129333157859419"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "SEITO",
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e745",
+      "d": "2025-08-01",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "「dip BATTLES ONE-MAN LIVE -MAX DECIBEL-」\nRAN シークレットゲスト",
+      "img": [
+        "images/2025-08-01-e745.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1951267341007986767"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e746",
+      "d": "2025-10-21",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBS/TBS ドラマイズム「君がトクベツ」\n第6話 / NAOYA",
+      "img": [
+        "images/2025-10-21-e746.jpg",
+        "images/2025-10-21-e746-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1980850118984364076"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e747",
+      "d": "2025-10-24",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第1話先行上映・完成披露トークイベント / NAOYA",
+      "img": [
+        "images/2025-10-24-e747.jpg",
+        "images/2025-10-24-e747-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1981711304676266052"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e748",
+      "d": "2025-10-28",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBS/TBS ドラマイズム「君がトクベツ」\n第7話 / NAOYA",
+      "img": [
+        "images/2025-10-28-e748.jpg",
+        "images/2025-10-28-e748-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1983383322274193648"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e749",
+      "d": "2025-10-29",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「DayDay.」\nNAOYA 出演",
+      "img": [
+        "images/2025-10-29-e749.jpg",
+        "images/2025-10-29-e749-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1983398734647177331"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e750",
+      "d": "2025-11-04",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBS/TBS ドラマイズム「君がトクベツ」\n第8話 / NAOYA",
+      "img": [
+        "images/2025-11-04-e750.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1985897294450057686"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e751",
+      "d": "2025-11-05",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第2話 / NAOYA",
+      "img": [
+        "images/2025-11-05-e751.jpg",
+        "images/2025-11-05-e751-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1986278691480240430"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e752",
+      "d": "2025-11-11",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBS/TBS ドラマイズム「君がトクベツ」\n最終話 / NAOYA",
+      "img": [
+        "images/2025-11-11-e752.jpg",
+        "images/2025-11-11-e752-2.jpg",
+        "images/2025-11-11-e752-3.jpg",
+        "images/2025-11-11-e752-4.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1988441623014109530"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e753",
+      "d": "2025-11-12",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第3話 / NAOYA",
+      "img": [
+        "images/2025-11-12-e753.jpg",
+        "images/2025-11-12-e753-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1988804021558132942"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e754",
+      "d": "2025-11-15",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "J-WAVE「KDDI LINKSCAPE」\nRAN・HAYATO 出演",
+      "img": [
+        "images/2025-11-15-e754.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1989657751988179153"
+        }
+      ],
+      "m": [
+        "RAN",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e755",
+      "d": "2025-11-19",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第4話 / NAOYA",
+      "img": [
+        "images/2025-11-19-e755.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1991341143150456980"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e756",
+      "d": "2025-11-26",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第5話 / NAOYA",
+      "img": [
+        "images/2025-11-26-e756.jpg",
+        "images/2025-11-26-e756-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1993884989981651089"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e757",
+      "d": "2025-12-05",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『ズートピア2』前夜祭\nHAYATO ご招待",
+      "img": [
+        "images/2025-12-05-e757.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1996942039725101178"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e758",
+      "d": "2025-12-06",
+      "e": null,
+      "k": [
+        "配信"
+      ],
+      "t": "YouTube「MAZZEL COLOR」\nEIKI「虹」",
+      "img": [
+        "images/2025-12-06-e758.jpg",
+        "images/2025-12-06-e758-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1997315587232669721"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e759",
+      "d": "2025-12-10",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第7話 / NAOYA",
+      "img": [
+        "images/2025-12-10-e759.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1998959600541028372"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e760",
+      "d": "2025-12-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第8話 / NAOYA",
+      "img": [
+        "images/2025-12-17-e760.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2001505992459383080"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e761",
+      "d": "2025-12-20",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBSラジオ「&TEAM TAKIのTAKIがキタ！」\nKAIRYU・RYUKI 出演",
+      "img": [
+        "images/2025-12-20-e761.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2002583766502654151"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e762",
+      "d": "2025-12-24",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n最終回 / NAOYA",
+      "img": [
+        "images/2025-12-24-e762.jpg",
+        "images/2025-12-24-e762-2.jpg",
+        "images/2025-12-24-e762-3.jpg",
+        "images/2025-12-24-e762-4.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2004061008412004779"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e763",
+      "d": "2026-04-13",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TOKAI RADIO「LIFE HACKERS!」\nNAOYA・HAYATO 出演",
+      "img": [
+        "images/2026-04-13-e763.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2043547689800073722"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e764",
+      "d": "2026-04-13",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "ZIP-FM「palette」\nNAOYA・HAYATO 出演",
+      "img": [
+        "images/2026-04-13-e764.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2043619684759765450"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e765",
+      "d": "2026-04-14",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM AICHI「EVENING STREET」\nNAOYA・HAYATO 出演",
+      "img": [
+        "images/2026-04-14-e765.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2044000460999405654"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e766",
+      "d": "2026-04-15",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "LOVE FM「music × serendipity」\nKAIRYU・RYUKI 出演",
+      "img": [
+        "images/2026-04-15-e766.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2044387424445645189"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e767",
+      "d": "2026-04-15",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM FUKUOKA「Hyper Night Program GOW!!」\nKAIRYU・RYUKI 出演",
+      "img": [
+        "images/2026-04-15-e767.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2044401876977045678"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e768",
+      "d": "2026-04-19",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TBSラジオ「杉本琢弥のVAVAVA」\nRAN・RYUKI・TAKUTO 出演",
+      "img": [
+        "images/2026-04-19-e768.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2045845024169177190"
+        }
+      ],
+      "m": [
+        "RAN",
+        "RYUKI",
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e769",
+      "d": "2026-04-24",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM802「BRIGHT MORNING」\nRAN・SEITO 出演",
+      "img": [
+        "images/2026-04-24-e769.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2047519462325461326"
+        }
+      ],
+      "m": [
+        "RAN",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e770",
+      "d": "2026-04-26",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM802「OSAKAN HOT 100」\nRAN・SEITO 出演",
+      "img": [
+        "images/2026-04-26-e770.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2048585966097707207"
+        }
+      ],
+      "m": [
+        "RAN",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e771",
+      "d": "2026-05-12",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「DayDay.」\nEIKI 出演",
+      "img": [
+        "images/2026-05-12-e771.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2054030637578039577"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e772",
+      "d": "2026-05-30",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "「Banquet」オンラインイベント",
+      "img": [
+        "images/2026-05-30-e772.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2060650273887203615"
+        }
+      ]
+    },
+    {
+      "id": "e773",
+      "d": "2026-06-15",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「ZIP!」\nNAOYA 出演",
+      "img": [
+        "images/2026-06-15-e773.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2066340553474945498"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e774",
+      "d": "2026-06-30",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『トイ・ストーリー5』ジャパンプレミア\nKAIRYU ご招待",
+      "img": [
+        "images/2026-06-30-e774.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2071916443873210579"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e775",
+      "d": "2026-07-21",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「ZIP!」\nNAOYA 出演",
+      "img": [
+        "images/2026-07-21-e775.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2079402214121259436"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e776",
+      "d": "2026-07-23",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "PiXXiE「tsk」Music Video\nEIKI 出演",
+      "img": [
+        "images/2026-07-23-e776.jpg",
+        "images/2026-07-23-e776-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2080269683241177405"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e777",
+      "d": "2026-08-08",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『ハイキュー!! オンザコート』\nRAN・EIKI ご招待",
+      "img": [
+        "images/2026-08-08-e777.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2086097601670078948"
+        }
+      ],
+      "m": [
+        "RAN",
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e778",
+      "d": "2026-08-20",
+      "e": null,
+      "k": [
+        "配信"
+      ],
+      "t": "YouTube「MAZZEL COLOR」\nHAYATO with 清水美依紗「Start of Something New」",
+      "img": [
+        "images/2026-08-20-e778.jpg",
+        "images/2026-08-20-e778-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2090262079710371955"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e779",
+      "d": "2026-09-06",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "「MAZZEL 1st photobook with ZEAL」発売記念トークショー",
+      "img": [
+        "images/2026-09-06-e779.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2096517165394608561"
+        }
       ]
     }
   ]
