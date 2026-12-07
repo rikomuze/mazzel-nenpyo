@@ -339,9 +339,14 @@
       ],
       "t": "NHK「Venue101」",
       "img": [
-        "images/2023-06-10-e017.jpg"
+        "images/2023-06-10-e017.jpg",
+        "images/2023-06-10-e017-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1667752684357840896"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/438/"
@@ -546,6 +551,12 @@
       "t": "「J-WAVE presents INSPIRE TOKYO 2023 ～Best Music & Market EXTRA」",
       "img": [
         "images/2023-07-17-e027.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1680902782013030401"
+        }
       ]
     },
     {
@@ -558,6 +569,12 @@
       "t": "「OSAKA GIGANTIC MUSIC FESTIVAL 2023」",
       "img": [
         "images/2023-07-22-e029.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1682659419832856578"
+        }
       ]
     },
     {
@@ -586,6 +603,12 @@
       "t": "「お台場冒険王2023 SUMMER SPLASH！めざましライブ」",
       "img": [
         "images/2023-07-27-e030.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1684445667941560321"
+        }
       ]
     },
     {
@@ -600,6 +623,10 @@
         "images/2023-08-14-e031.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1691050282656956416"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/722/"
@@ -628,6 +655,12 @@
       "t": "「SUMMER SONIC 2023 千葉」",
       "img": [
         "images/2023-08-19-e033.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1692770881708466222"
+        }
       ]
     },
     {
@@ -778,6 +811,12 @@
       "t": "「Rolling Stone Japan LIVE 2023」",
       "img": [
         "images/2023-09-03-e040.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1698300310060724383"
+        }
       ]
     },
     {
@@ -789,7 +828,18 @@
       ],
       "t": "「CDTVライブ！ライブ！フェスティバル2023」",
       "img": [
-        "images/2023-09-18-e041.jpg"
+        "images/2023-09-18-e041.jpg",
+        "images/2023-09-18-e041-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1703724294835188129"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1703723036598325688"
+        }
       ]
     },
     {
@@ -865,7 +915,14 @@
       ],
       "t": "「J-WAVE INNOVATION WORLD FESTA 2023」",
       "img": [
+        "images/2023-10-15-e051-2.jpg",
         "images/2023-10-15-e051.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1713523897671569477"
+        }
       ]
     },
     {
@@ -984,9 +1041,42 @@
       ],
       "t": "「バズリズム LIVE 2023」",
       "img": [
-        "images/2023-11-03-e056.jpg"
+        "images/2023-11-03-e056.jpg",
+        "images/2023-11-03-e056-2.jpg",
+        "images/2023-11-03-e056-3.jpg",
+        "images/2023-11-03-e056-4.jpg",
+        "images/2023-11-03-e056-5.jpg",
+        "images/2023-11-03-e056-6.jpg",
+        "images/2023-11-03-e056-7.jpg",
+        "images/2023-11-03-e056-8.jpg",
+        "images/2023-11-03-e056-9.jpg",
+        "images/2023-11-03-e056-10.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720729848711446947"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720439435177730223"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720729597082247333"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720729345814340013"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720729093858017426"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720728842359222553"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/1315/"
@@ -1058,9 +1148,35 @@
       ],
       "t": "読売テレビ「ベストヒット歌謡祭2023」",
       "img": [
-        "images/2023-11-16-e055.jpg"
+        "images/2023-11-16-e055.jpg",
+        "images/2023-11-16-e055-2.jpg",
+        "images/2023-11-16-e055-3.jpg",
+        "images/2023-11-16-e055-4.jpg",
+        "images/2023-11-16-e055-5.jpg",
+        "images/2023-11-16-e055-6.jpg",
+        "images/2023-11-16-e055-7.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725422967428153809"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725421989203181790"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725421666631864586"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725422207734817113"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725423944839385206"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/1307/"
@@ -1144,7 +1260,57 @@
       ],
       "t": "「D.U.N.K. Showcase in KYOCERA DOME OSAKA」",
       "img": [
-        "images/2023-12-02-e063.jpg"
+        "images/2023-12-02-e063.jpg",
+        "images/2023-12-02-e063-2.jpg",
+        "images/2023-12-02-e063-3.jpg",
+        "images/2023-12-02-e063-4.jpg",
+        "images/2023-12-02-e063-5.jpg",
+        "images/2023-12-02-e063-6.jpg",
+        "images/2023-12-02-e063-7.jpg",
+        "images/2023-12-02-e063-8.jpg",
+        "images/2023-12-02-e063-9.jpg",
+        "images/2023-12-02-e063-10.jpg",
+        "images/2023-12-02-e063-11.jpg",
+        "images/2023-12-02-e063-12.jpg",
+        "images/2023-12-02-e063-13.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731130380390965448"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731570027688517637"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731130128875602428"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1730940107816071660"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731570279439343785"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731569272499880300"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731569524254912828"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731129877242265846"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731569022636884170"
+        }
       ]
     },
     {
@@ -1204,9 +1370,14 @@
       ],
       "t": "TBS「CDTVライブ！ライブ！年越しスペシャル！2023→2024」",
       "img": [
+        "images/2023-12-31-e066-2.jpg",
         "images/2023-12-31-e066.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1741625284854501420"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/1402/"
@@ -1266,7 +1437,14 @@
       ],
       "t": "「BEAT AX Vol.2」DAY2",
       "img": [
+        "images/2024-01-17-e071-2.jpg",
         "images/2024-01-17-e071.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1747627332939272434"
+        }
       ]
     },
     {
@@ -1295,6 +1473,12 @@
       "t": "「FUKUOKA MUSIC FES.2024」",
       "img": [
         "images/2024-01-20-e072.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1748704430453641564"
+        }
       ]
     },
     {
@@ -1339,6 +1523,12 @@
       "t": "「めざましテレビ30周年フェス in 福岡」",
       "img": [
         "images/2024-02-24-e076.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1761348998814982590"
+        }
       ]
     },
     {
@@ -1449,6 +1639,12 @@
       "t": "「STARLIGHT+ 2024」",
       "img": [
         "images/2024-03-16-e083.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1768993117968207875"
+        }
       ]
     },
     {
@@ -1815,6 +2011,12 @@
       "t": "「TGC KUMAMOTO 2024」",
       "img": [
         "images/2024-04-13-e104.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1779143752734462256"
+        }
       ]
     },
     {
@@ -1914,6 +2116,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1784928117599146315"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/2587/"
         }
@@ -1971,6 +2177,10 @@
         "images/2024-05-14-e109.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1790357643992945072"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/2680/"
@@ -2039,6 +2249,10 @@
         "images/2024-05-27-e114.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1795077622919053814"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/2740/"
@@ -2339,6 +2553,12 @@
       "t": "「OSAKA GIGANTIC MUSIC FESTIVAL 2024」",
       "img": [
         "images/2024-07-20-e131.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1814614981578563858"
+        }
       ]
     },
     {
@@ -2350,9 +2570,14 @@
       ],
       "t": "日本テレビ「変顔スパイ」",
       "img": [
+        "images/2024-07-21-e129-2.jpg",
         "images/2024-07-21-e129.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1814903633873395738"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3169/"
@@ -2420,6 +2645,12 @@
       "t": "「s**t kingz Fes 2024 ももたろう」",
       "img": [
         "images/2024-07-27-e138.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1817184948106719285"
+        }
       ]
     },
     {
@@ -2432,6 +2663,12 @@
       "t": "「XD World Music Festival」",
       "img": [
         "images/2024-07-28-e139.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1817545557893890321"
+        }
       ]
     },
     {
@@ -2539,6 +2776,12 @@
       "t": "「お台場冒険王2024 めざましライブ」",
       "img": [
         "images/2024-08-11-e145.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1822575504660295706"
+        }
       ]
     },
     {
@@ -2682,6 +2925,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1828190687088796009"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3320/"
         }
@@ -2696,9 +2943,14 @@
       ],
       "t": "NHK「Venue101」",
       "img": [
+        "images/2024-08-31-e151-2.jpg",
         "images/2024-08-31-e151.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1830055473871274015"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3356/"
@@ -2714,7 +2966,14 @@
       ],
       "t": "「a-nation 2024」",
       "img": [
+        "images/2024-09-01-e153-2.jpg",
         "images/2024-09-01-e153.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1830177291533763057"
+        }
       ]
     },
     {
@@ -2758,9 +3017,14 @@
       ],
       "t": "NHK「うたコン」",
       "img": [
+        "images/2024-09-10-e155-2.jpg",
         "images/2024-09-10-e155.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1833471733799571644"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3386/"
@@ -2950,6 +3214,12 @@
       "t": "「The Performance Zero」",
       "img": [
         "images/2024-10-05-e165.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1842761710756585979"
+        }
       ]
     },
     {
@@ -2962,6 +3232,12 @@
       "t": "「TOKYO ISLAND 2024」",
       "img": [
         "images/2024-10-12-e168.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1845268214718071127"
+        }
       ]
     },
     {
@@ -2974,6 +3250,12 @@
       "t": "「GFEST.2024」",
       "img": [
         "images/2024-10-13-e169.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1845379562122940739"
+        }
       ]
     },
     {
@@ -3048,6 +3330,12 @@
       "t": "「TOKYO FM LIVE INCLUSION SHIBUYA」",
       "img": [
         "images/2024-10-19-e172.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1847639871776837998"
+        }
       ]
     },
     {
@@ -3132,6 +3420,12 @@
       "t": "「VS. 超特急」",
       "img": [
         "images/2024-11-04-e177.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1853406566973874232"
+        }
       ]
     },
     {
@@ -3143,9 +3437,14 @@
       ],
       "t": "NHK BS「JOYNT POPS」",
       "img": [
+        "images/2024-11-16-e179-2.jpg",
         "images/2024-11-16-e179.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1857451241498157102"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3712/"
@@ -3206,6 +3505,12 @@
       "t": "「Livejack 2024 SMASH BEAT SP」",
       "img": [
         "images/2024-11-23-e180.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1860284663597793356"
+        }
       ]
     },
     {
@@ -3288,9 +3593,14 @@
       ],
       "t": "日本テレビ「有吉ゼミ」",
       "img": [
-        "images/2024-12-16-e182.jpg"
+        "images/2024-12-16-e182.jpg",
+        "images/2024-12-16-e182-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1868620841019388347"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3781/"
@@ -3310,9 +3620,14 @@
       ],
       "t": "日本テレビ「ヒルナンデス！」",
       "img": [
-        "images/2024-12-18-e184.jpg"
+        "images/2024-12-18-e184.jpg",
+        "images/2024-12-18-e184-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1869245005728284705"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3795/"
@@ -3350,9 +3665,14 @@
       ],
       "t": "TBS「CDTVライブ！ライブ！年越しスペシャル！2024→2025」",
       "img": [
+        "images/2024-12-31-e185-2.jpg",
         "images/2024-12-31-e185.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1874148106159395039"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3797/"
@@ -3386,9 +3706,14 @@
       ],
       "t": "「D.U.N.K. Showcase in K-Arena Yokohama」DAY2",
       "img": [
+        "images/2025-01-13-e190-2.jpg",
         "images/2025-01-13-e190.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1878790487118914017"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/3705/"
@@ -3695,6 +4020,10 @@
       "src": [
         {
           "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1903732856171663628"
+        },
+        {
+          "name": "公式X",
           "url": "https://x.com/mazzel_official/status/1902587153537765754"
         }
       ],
@@ -3736,6 +4065,12 @@
       "t": "「The Performance」",
       "img": [
         "images/2025-03-29-e206.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1905972918322188696"
+        }
       ]
     },
     {
@@ -3761,6 +4096,12 @@
       "img": [
         "images/2025-04-04-e208.jpg",
         "images/2025-04-04-e208-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1908029266933043344"
+        }
       ]
     },
     {
@@ -3775,6 +4116,10 @@
         "images/2025-04-05-e609.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1908424083760411117"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/1891744767702102248"
@@ -3794,6 +4139,12 @@
       "t": "TOKYO MX「音ボケPOPS」",
       "img": [
         "images/2025-04-06-e209.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1908724827210584385"
+        }
       ],
       "m": [
         "RYUKI",
@@ -3833,8 +4184,14 @@
         "出演"
       ],
       "t": "tbc東北放送「ひるまでウォッチン！」第2部",
-      "img": [],
+      "img": [
+        "images/2025-04-09-e213.jpg"
+      ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1909805172102250604"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4261/"
@@ -4074,6 +4431,12 @@
       "img": [
         "images/2025-04-19-e227.jpg",
         "images/2025-04-19-e227-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1913512982237352401"
+        }
       ]
     },
     {
@@ -4095,6 +4458,10 @@
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/1913142958360060022"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1913836770653086168"
         }
       ]
     },
@@ -4170,6 +4537,10 @@
         "images/2025-05-03-e237-v2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1918622729156059390"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/4110/"
@@ -4272,6 +4643,12 @@
       "t": "NHK「沼にハマってきいてみた」",
       "img": [
         "images/2025-05-17-e249.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1923723162757546108"
+        }
       ]
     },
     {
@@ -4286,6 +4663,10 @@
         "images/2025-05-20-e244.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1924827813896716689"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4392/"
@@ -4304,6 +4685,10 @@
         "images/2025-05-24-e255.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1926234586675024338"
+        },
         {
           "name": "Wikipedia",
           "url": "https://ja.wikipedia.org/wiki/MAZZEL"
@@ -4356,6 +4741,12 @@
       "t": "「OSAKA MUSIC LOVER -PASSION-」",
       "img": [
         "images/2025-06-05-e264.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1930611501087248620"
+        }
       ]
     },
     {
@@ -4389,9 +4780,14 @@
       ],
       "t": "TBS「それSnow Manにやらせて下さい」",
       "img": [
+        "images/2025-06-06-e252-2.jpg",
         "images/2025-06-06-e252.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1930961463658811767"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4422/"
@@ -4629,6 +5025,12 @@
       "img": [
         "images/2025-07-12-e283.jpg"
       ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1943802554225504672"
+        }
+      ],
       "m": [
         "KAIRYU",
         "SEITO"
@@ -4645,9 +5047,27 @@
       "img": [
         "images/2025-07-19-e287.jpg",
         "images/2025-07-19-e287-2.jpg",
-        "images/2025-07-19-e286.jpg"
+        "images/2025-07-19-e286.jpg",
+        "images/2025-07-19-e287-3.jpg",
+        "images/2025-07-19-e287-4.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1946556992254005533"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1946887667859554787"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1947520426764112331"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1947533721818829201"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4471/"
@@ -4680,6 +5100,12 @@
       "t": "「NUMBER SHOT2025」",
       "img": [
         "images/2025-07-21-e288.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1947224658044153877"
+        }
       ]
     },
     {
@@ -4820,6 +5246,12 @@
       "t": "「LuckyFes'25」",
       "img": [
         "images/2025-08-09-e298.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1954081526364389513"
+        }
       ]
     },
     {
@@ -4867,6 +5299,12 @@
       "t": "「SUMMER SONIC 2025 OSAKA」",
       "img": [
         "images/2025-08-16-e301.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1956584597573234691"
+        }
       ]
     },
     {
@@ -4879,6 +5317,12 @@
       "t": "「SUMMER SONIC 2025 TOKYO」",
       "img": [
         "images/2025-08-17-e302.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1956931452173681013"
+        }
       ]
     },
     {
@@ -4954,6 +5398,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1960178770163499316"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4538/"
         }
@@ -5003,7 +5451,18 @@
       ],
       "t": "「a-nation 2025」",
       "img": [
-        "images/2025-08-30-e312.jpg"
+        "images/2025-08-30-e312.jpg",
+        "images/2025-08-30-e312-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1961680075562365237"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1962420330393411984"
+        }
       ]
     },
     {
@@ -5068,9 +5527,28 @@
       ],
       "t": "「マイナビ TGC 2025 A/W」\nNAOYA 出演",
       "img": [
-        "images/2025-09-06-e614.jpg"
+        "images/2025-09-06-e614.jpg",
+        "images/2025-09-06-e614-2.jpg",
+        "images/2025-09-06-e614-3.jpg",
+        "images/2025-09-06-e614-4.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1964282406191714802"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1964294248846725233"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1965345255538180506"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1965348778963312917"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4608/"
@@ -5118,6 +5596,12 @@
       "t": "「TOMAKOMAI MIRAI FEST 2025」",
       "img": [
         "images/2025-09-14-e317.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1967145123156046115"
+        }
       ]
     },
     {
@@ -5286,9 +5770,14 @@
       ],
       "t": "TBS「オールスター感謝祭’25秋」\nEIKI 赤坂5丁目ミニマラソン出場",
       "img": [
-        "images/2025-10-04-e618.jpg"
+        "images/2025-10-04-e618.jpg",
+        "images/2025-10-04-e618-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1974487695096451309"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4638/"
@@ -5333,6 +5822,12 @@
       "t": "「Lemino MUSIC FES」",
       "img": [
         "images/2025-10-06-e327.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1975152345995686327"
+        }
       ]
     },
     {
@@ -5357,9 +5852,18 @@
       ],
       "t": "「TGC 北九州 2025」",
       "img": [
-        "images/2025-10-12-e330.jpg"
+        "images/2025-10-12-e330.jpg",
+        "images/2025-10-11-e330-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1976953844686057509"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1977289141017797099"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4543/"
@@ -5380,6 +5884,12 @@
       "t": "「HIROSHIMA CONTI-NeW FeS 2025」",
       "img": [
         "images/2025-10-12-e329.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1977308824739647870"
+        }
       ]
     },
     {
@@ -5392,6 +5902,12 @@
       "t": "TBS「ラヴィット！」",
       "img": [
         "images/2025-10-16-e331.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1978667749585907995"
+        }
       ],
       "m": [
         "NAOYA",
@@ -5502,7 +6018,18 @@
       ],
       "t": "「めざましライブ2025」",
       "img": [
-        "images/2025-10-22-e338.jpg"
+        "images/2025-10-22-e338.jpg",
+        "images/2025-10-22-e338-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1980982050950979722"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1981308314337321035"
+        }
       ]
     },
     {
@@ -5536,9 +6063,14 @@
       ],
       "t": "日本テレビ ドラマ「セラピーゲーム」\nNAOYA W主演・放送開始 / ED「Only You」",
       "img": [
-        "images/2025-10-29-e621.jpg"
+        "images/2025-10-29-e621.jpg",
+        "images/2025-10-29-e621-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1983724537708736864"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/news/4685/"
@@ -5580,6 +6112,12 @@
       "t": "「宗像フェス2025」",
       "img": [
         "images/2025-11-02-e342.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1984931489528832265"
+        }
       ]
     },
     {
@@ -5665,6 +6203,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1987863774473457775"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4782/"
         }
@@ -5696,6 +6238,12 @@
       "img": [
         "images/2025-11-12-e349.jpg"
       ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1988414214273384448"
+        }
+      ],
       "m": [
         "NAOYA",
         "HAYATO",
@@ -5712,6 +6260,12 @@
       "t": "TBSラジオ「アフター6ジャンクション2」",
       "img": [
         "images/2025-11-20-e351.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1991493970204262629"
+        }
       ],
       "m": [
         "KAIRYU",
@@ -5809,6 +6363,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1994374851562533258"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4806/"
         }
@@ -5867,6 +6425,12 @@
       "t": "日本テレビ「DayDay.」",
       "img": [
         "images/2025-12-08-e361.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1997872137290535177"
+        }
       ]
     },
     {
@@ -5943,9 +6507,42 @@
       ],
       "t": "TBS「究極の男は誰だ!?最強スポーツ男子頂上決戦」",
       "img": [
-        "images/2025-12-21-e353.jpg"
+        "images/2025-12-21-e353.jpg",
+        "images/2025-12-21-e353-2.jpg",
+        "images/2025-12-21-e353-3.jpg",
+        "images/2025-12-21-e353-4.jpg",
+        "images/2025-12-21-e353-5.jpg",
+        "images/2025-12-21-e353-6.jpg",
+        "images/2025-12-21-e353-7.jpg",
+        "images/2025-12-21-e353-8.jpg",
+        "images/2025-12-21-e353-9.jpg",
+        "images/2025-12-21-e353-10.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2002729933701829047"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2002734030429856255"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2002733636744106066"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2002733539763339599"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2002733423597846797"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2002732521075978280"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4804/"
@@ -5969,6 +6566,12 @@
       "t": "NHK総合「第17回明石家紅白！」",
       "img": [
         "images/2025-12-28-e369.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2005246140556714157"
+        }
       ]
     },
     {
@@ -5998,9 +6601,31 @@
       "img": [
         "images/2025-12-29-e371.jpg",
         "images/2025-12-29-e371-2.jpg",
-        "images/2025-12-29-e371-3.jpg"
+        "images/2025-12-29-e371-3.jpg",
+        "images/2025-12-29-e371-4.jpg",
+        "images/2025-12-29-e371-5.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2005639008320377197"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2006006358559318268"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2005640168964063484"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2005911736977633314"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2005639829980315728"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4859/"
@@ -6020,6 +6645,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2006523453822931126"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4869/"
         }
@@ -6038,6 +6667,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2006314462274535424"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/4842/"
         }
@@ -6055,6 +6688,10 @@
         "images/2026-01-02-e375.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2006878102463426919"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4871/"
@@ -6177,9 +6814,34 @@
       ],
       "t": "「SDGs推進 TGC しずおか 2026」",
       "img": [
-        "images/2026-01-10-e382.jpg"
+        "images/2026-01-10-e382-2.jpg",
+        "images/2026-01-10-e382.jpg",
+        "images/2026-01-10-e382-3.jpg",
+        "images/2026-01-10-e382-4.jpg",
+        "images/2026-01-10-e382-5.jpg",
+        "images/2026-01-10-e382-6.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2009922801675948520"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2009918056756330712"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2011700710182920505"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2011053112535237013"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2010698281731367279"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/4634/"
@@ -6216,6 +6878,12 @@
       "t": "「セラピーゲーム」GP観覧",
       "img": [
         "images/2026-01-16-e384.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2013944824412647464"
+        }
       ]
     },
     {
@@ -6227,9 +6895,15 @@
       ],
       "t": "舞台「セラピーゲーム」/ 日本青年館ホール\nNAOYA W主演（〜1/25）",
       "img": [
-        "images/2026-01-16-e623.jpg"
+        "images/2026-01-16-e623.jpg",
+        "images/2026-01-16-e623-2.jpg",
+        "images/2026-01-16-e623-3.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2015403776535072909"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/news/4751/"
@@ -6255,6 +6929,10 @@
         "images/2026-01-19-e385.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2013087992160620859"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4908/"
@@ -6290,6 +6968,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2015415511807610914"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4910/"
         }
@@ -6307,6 +6989,10 @@
         "images/2026-01-29-e387.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2016874720013251015"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4914/"
@@ -6326,6 +7012,12 @@
       "t": "「Only You」オンラインイベント",
       "img": [
         "images/2026-01-31-e390.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2017520360850387070"
+        }
       ]
     },
     {
@@ -6337,12 +7029,17 @@
       ],
       "t": "「BANQUET BANG」MV公開",
       "img": [
-        "images/2026-02-02-e391-mv.jpg"
+        "images/2026-02-02-e391-mv.jpg",
+        "images/2026-02-02-e391-2.jpg"
       ],
       "src": [
         {
           "name": "YouTube",
           "url": "https://www.youtube.com/watch?v=KmWhrWESKPU"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2022885327925580044"
         }
       ]
     },
@@ -6384,6 +7081,12 @@
       "t": "「Only You」ミニライブ at 広島",
       "img": [
         "images/2026-02-06-e395.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2019760692220325898"
+        }
       ]
     },
     {
@@ -6396,6 +7099,12 @@
       "t": "テレビ東京「ミュージックカプセル」",
       "img": [
         "images/2026-02-06-e396.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2019636383116325282"
+        }
       ],
       "m": [
         "NAOYA",
@@ -6412,6 +7121,12 @@
       "t": "「Only You」ミニライブ at 香川",
       "img": [
         "images/2026-02-07-e397.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2020143361185738759"
+        }
       ]
     },
     {
@@ -6424,6 +7139,12 @@
       "t": "デビュー1000日",
       "img": [
         "images/2026-02-09-e398.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2020695906035933417"
+        }
       ]
     },
     {
@@ -6436,6 +7157,12 @@
       "t": "「Only You」ミニライブ at 東京",
       "img": [
         "images/2026-02-10-e399.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2021185976089845893"
+        }
       ]
     },
     {
@@ -6464,6 +7191,12 @@
       "t": "「Only You」ミニライブ at 愛知",
       "img": [
         "images/2026-02-11-e400.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2021525456303038950"
+        }
       ]
     },
     {
@@ -6497,6 +7230,12 @@
       "t": "フジテレビ「トークィーンズ」",
       "img": [
         "images/2026-02-12-e401.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2022216155864444985"
+        }
       ],
       "m": [
         "KAIRYU",
@@ -6544,6 +7283,12 @@
       "t": "「Only You」ミニライブ at 福岡",
       "img": [
         "images/2026-02-22-e404.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2025563671242604787"
+        }
       ]
     },
     {
@@ -6556,6 +7301,12 @@
       "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン1 第4回（最終回）地上波放送・FOD完全版配信（ジャズバンド）",
       "img": [
         "images/2026-02-23-e405.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2026135812136661405"
+        }
       ]
     },
     {
@@ -6568,6 +7319,12 @@
       "t": "「Only You」ミニライブ at 新潟",
       "img": [
         "images/2026-02-23-e406.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2025909412888785403"
+        }
       ]
     },
     {
@@ -6581,6 +7338,12 @@
       "img": [
         "images/2026-02-25-e407.jpg",
         "images/2026-02-25-e407-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2026638596992843784"
+        }
       ]
     },
     {
@@ -6594,6 +7357,12 @@
       "img": [
         "images/2026-02-28-e409.jpg",
         "images/2026-02-28-e409-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2027695598678454622"
+        }
       ]
     },
     {
@@ -6605,9 +7374,14 @@
       ],
       "t": "NHK総合「第7回全日本ブレイキン選手権」",
       "img": [
-        "images/2026-03-01-e408.jpg"
+        "images/2026-03-01-e408.jpg",
+        "images/2026-03-01-e408-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2030214655084552542"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5006/"
@@ -6732,6 +7506,12 @@
       "t": "「D.U.N.K. Showcase in K-Arena Yokohama 2026」DAY1",
       "img": [
         "images/2026-03-13-e415.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2032423354716868879"
+        }
       ]
     },
     {
@@ -6743,7 +7523,23 @@
       ],
       "t": "「D.U.N.K. Showcase in K-Arena Yokohama 2026」DAY2",
       "img": [
-        "images/2026-03-14-e416.jpg"
+        "images/2026-03-14-e416.jpg",
+        "images/2026-03-14-e416-2.jpg",
+        "images/2026-03-14-e416-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2032790572965179701"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2033163012182540742"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2038228942063292586"
+        }
       ]
     },
     {
@@ -6755,7 +7551,18 @@
       ],
       "t": "「D.U.N.K. Showcase in K-Arena Yokohama 2026」DAY3",
       "img": [
-        "images/2026-03-15-e417.jpg"
+        "images/2026-03-15-e417.jpg",
+        "images/2026-03-15-e417-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2033168413271654609"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2037490738179752191"
+        }
       ]
     },
     {
@@ -6784,6 +7591,12 @@
       "t": "平安神宮御鎮座百三十年記念 MAZZEL奉納Special Live\n平安神宮",
       "img": [
         "images/2026-03-20-e420.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2035344878704689428"
+        }
       ]
     },
     {
@@ -6871,6 +7684,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2037757517359632411"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5074/"
         }
@@ -6888,6 +7705,10 @@
         "images/2026-03-28-e428.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2037839615588282642"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5081/"
@@ -6910,6 +7731,10 @@
         "images/2026-03-28-e432.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2037765220064793037"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5105/"
@@ -6951,6 +7776,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2038619029561348365"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5063/"
         }
@@ -6968,6 +7797,10 @@
         "images/2026-03-30-e434.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2038431972608110971"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5119/"
@@ -6990,6 +7823,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2038962789558174021"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/3612/"
         }
@@ -7004,9 +7841,19 @@
       ],
       "t": "テレビ朝日「ミュージックステーションDREAM LIVE 春の3時間30分スペシャル」",
       "img": [
+        "images/2026-04-03-e421-2.jpg",
+        "images/2026-04-03-e421-3.jpg",
         "images/2026-04-03-e421.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2040050433872511146"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2045438314782863557"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5072/"
@@ -7050,9 +7897,18 @@
       ],
       "t": "NHK総合「Venue101」",
       "img": [
-        "images/2026-04-04-e626.jpg"
+        "images/2026-04-04-e626.jpg",
+        "images/2026-04-04-e626-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2040437901109113323"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2040731178765066626"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2040376691789561926"
@@ -7087,6 +7943,10 @@
         "images/2026-04-06-e627.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2040987316559458682"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2040761369889218652"
@@ -7165,6 +8025,10 @@
         "images/2026-04-11-e441-v2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2042948022217379855"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/4972/"
@@ -7305,6 +8169,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2045470091563917546"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/4984/"
         }
@@ -7322,9 +8190,14 @@
       ],
       "t": "NHK「うたコン」",
       "img": [
-        "images/2026-04-21-e443.jpg"
+        "images/2026-04-21-e443.jpg",
+        "images/2026-04-21-e443-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2046845768804540812"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5187/"
@@ -7407,8 +8280,14 @@
         "出演"
       ],
       "t": "中京テレビ「あさドレ♪」",
-      "img": [],
+      "img": [
+        "images/2026-04-29-e454.jpg"
+      ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2049770800593674745"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5253/"
@@ -7427,6 +8306,10 @@
         "images/2026-04-29-e455.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2049763534364692849"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5257/"
@@ -7574,6 +8457,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2053480627887104242"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5261/"
         }
@@ -7597,6 +8484,10 @@
         "images/2026-05-13-e464.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2054414567774801988"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5317/"
@@ -7643,6 +8534,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2055259924066865627"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5306/"
         }
@@ -7663,6 +8558,10 @@
         "images/2026-05-15-e465.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2055158203160440971"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5314/"
@@ -7706,6 +8605,10 @@
         "images/2026-05-17-e471.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2055986399644615123"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5156/"
@@ -7761,6 +8664,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2059954518801191351"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5323/"
         }
@@ -7778,6 +8685,10 @@
         "images/2026-05-29-e473.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2060166064475107622"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5344/"
@@ -7805,7 +8716,14 @@
       ],
       "t": "MAZZEL 1st Arena Tour\n“Shall we hit the Banquet?”\n国立代々木競技場 第一体育館 DAY2",
       "img": [
-        "images/2026-06-07-e477-v2.jpg"
+        "images/2026-06-07-e477-v2.jpg",
+        "images/2026-06-07-e477-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2064226953117438142"
+        }
       ]
     },
     {
@@ -7889,6 +8807,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2069451872658956590"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5390/"
         }
@@ -7906,6 +8828,10 @@
         "images/2026-06-24-e481.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2069603406948569252"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5420/"
@@ -7967,6 +8893,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2071825729747321224"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5446/"
         }
@@ -7988,6 +8918,10 @@
         "images/2026-07-04-e484-v2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2073302085278564649"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5450/"
@@ -8029,6 +8963,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2073286739062579674"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5443/"
         },
@@ -8047,9 +8985,18 @@
       ],
       "t": "「BEAT AX -SUMMER EDITION 2026-」",
       "img": [
-        "images/2026-07-10-e487.jpg"
+        "images/2026-07-10-e487.jpg",
+        "images/2026-07-10-e487-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2075557364095467733"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2077683017724899408"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5378/"
@@ -8065,9 +9012,23 @@
       ],
       "t": "TBS「音楽の日2026」",
       "img": [
-        "images/2026-07-18-e485-v2.jpg"
+        "images/2026-07-18-e485-v2.jpg",
+        "images/2026-07-18-e485-2.jpg",
+        "images/2026-07-18-e485-3.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2078457865631940938"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2079842595283607606"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2080966046408946009"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5455/"
@@ -8086,6 +9047,10 @@
         "images/2026-07-18-e633.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2078320627430437041"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2078097146986090674"
@@ -8108,6 +9073,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2079730498608529867"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5481/"
         }
@@ -8128,6 +9097,10 @@
         "images/2026-07-21-e489.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2079402919854825787"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5485/"
@@ -8194,6 +9167,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2083820359133155681"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5098/"
         }
@@ -8208,9 +9185,14 @@
       ],
       "t": "日本テレビ「ZIP!」",
       "img": [
+        "images/2026-08-04-e493-2.jpg",
         "images/2026-08-04-e493.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2084838900649107742"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5507/"
@@ -8258,6 +9240,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2086385066629009709"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5440/"
         }
@@ -8290,8 +9276,14 @@
         "出演"
       ],
       "t": "フジテレビ「ノンストップ！」",
-      "img": [],
+      "img": [
+        "images/2026-08-13-e498.jpg"
+      ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2087758306769350729"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5519/"
@@ -8350,9 +9342,14 @@
       ],
       "t": "「SUMMER SONIC 2026」",
       "img": [
+        "images/2026-08-16-e501-2.jpg",
         "images/2026-08-16-e501.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2088860537019109873"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5130/"
@@ -8402,9 +9399,14 @@
       ],
       "t": "日本テレビ「DayDay.」",
       "img": [
+        "images/2026-08-25-e504-2.jpg",
         "images/2026-08-25-e504.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2092081092010594542"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5546/"
@@ -8475,9 +9477,14 @@
       ],
       "t": "NHK総合 / NHK ONE「The Covers 西城秀樹ナイト！」",
       "img": [
+        "images/2026-08-27-e499-2.jpg",
         "images/2026-08-27-e499.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2092972885476548662"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5533/"
@@ -8536,9 +9543,15 @@
       ],
       "t": "TBS「ハマダ歌謡祭★オオカミ少年」",
       "img": [
+        "images/2026-09-04-e506-2.jpg",
+        "images/2026-09-04-e506-3.jpg",
         "images/2026-09-04-e506-v2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2095843919728975883"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5561/"
@@ -8557,9 +9570,14 @@
       ],
       "t": "「ASUTO MUSIC PARK 2026」",
       "img": [
+        "images/2026-09-05-e507-2.jpg",
         "images/2026-09-05-e507.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2096151768837353903"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/5398/"
@@ -8689,9 +9707,14 @@
       ],
       "t": "日本テレビ「1億2000万人のありがとう 歌の感謝祭」",
       "img": [
+        "images/2026-09-23-e511-2.jpg",
         "images/2026-09-23-e511.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2102760507774210109"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5605/"
@@ -8707,9 +9730,14 @@
       ],
       "t": "日本テレビ「ヒルナンデス！」",
       "img": [
+        "images/2026-09-23-e515-2.jpg",
         "images/2026-09-23-e515.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2102622998637527044"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5620/"
@@ -8729,10 +9757,21 @@
       ],
       "t": "「Rakuten GirlsAward 2026 AUTUMN/WINTER」",
       "img": [
+        "images/2026-09-26-e517-3.jpg",
+        "images/2026-09-26-e517-5.jpg",
+        "images/2026-09-26-e517-4.jpg",
         "images/2026-09-26-e517.jpg",
         "images/2026-09-26-e517-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2103823238082298286"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2103822845763891224"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/category/media/event/"
@@ -8939,9 +9978,14 @@
       ],
       "t": "日本テレビ「沸騰ワード10」",
       "img": [
+        "images/2026-10-09-e520-2.jpg",
         "images/2026-10-09-e520.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2108539119400030616"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5659/"
@@ -9000,9 +10044,14 @@
       ],
       "t": "「BMSG FES'26」お台場BMSG FES特設会場 DAY3",
       "img": [
+        "images/2026-10-12-e525-2.jpg",
         "images/2026-10-12-e525.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2109620063787766258"
+        },
         {
           "name": "Wikipedia",
           "url": "https://ja.wikipedia.org/wiki/MAZZEL"
@@ -9022,9 +10071,14 @@
       ],
       "t": "テレビ朝日「ラブ!!Jリーグ」\nKAIRYU 出演",
       "img": [
+        "images/2026-10-17-e526-2.jpg",
         "images/2026-10-17-e526.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2111287711273488864"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5668/"
@@ -9043,9 +10097,14 @@
       ],
       "t": "日本テレビ「VS.超特急」\nKAIRYU・RAN・SEITO 出演",
       "img": [
+        "images/2026-10-20-e524-2.jpg",
         "images/2026-10-20-e524.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2112368143557607781"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5666/"
@@ -9066,9 +10125,14 @@
       ],
       "t": "NHK「＃バズ英語〜SNSで世界をみよう〜」\nNAOYA・HAYATO 出演",
       "img": [
+        "images/2026-10-20-e527-2.jpg",
         "images/2026-10-20-e527.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2112499939356099060"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5685/"
@@ -9088,9 +10152,14 @@
       ],
       "t": "日本テレビ「ヒルナンデス！」\nNAOYA・RAN 出演",
       "img": [
+        "images/2026-10-20-e530-2.jpg",
         "images/2026-10-20-e530.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2112407210072432654"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5689/"
@@ -9110,9 +10179,14 @@
       ],
       "t": "TBS「よるのブランチ」\nKAIRYU・SEITO・RYUKI・TAKUTO 出演",
       "img": [
+        "images/2026-10-22-e529-2.jpg",
         "images/2026-10-22-e529.jpg"
       ],
       "src": [
+        {
+          "name": "公式",
+          "url": "https://x.com/mazzel_official/status/2113151125834895444"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5701/"
@@ -9134,7 +10208,14 @@
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nLINE CUBE SHIBUYA",
       "img": [
+        "images/2026-10-22-e533-2.jpg",
         "images/2026-10-22-e533.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2113251375123669166"
+        }
       ]
     },
     {
@@ -9168,9 +10249,14 @@
       ],
       "t": "NHK Eテレ / NHK ONE「沼にハマってきいてみた」\nRYUKI・EIKI 出演",
       "img": [
+        "images/2026-10-24-e535-2.jpg",
         "images/2026-10-24-e535.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2113961016166162643"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5725/"
@@ -9190,7 +10276,14 @@
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nカナモトホール",
       "img": [
+        "images/2026-10-24-e537-2.jpg",
         "images/2026-10-24-e537.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2113956220939989316"
+        }
       ]
     },
     {
@@ -9202,7 +10295,14 @@
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n函館サーモン・まるなまホール",
       "img": [
+        "images/2026-10-25-e538-2.jpg",
         "images/2026-10-25-e538.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2114305971581300894"
+        }
       ]
     },
     {
@@ -9344,12 +10444,17 @@
       ],
       "t": "映画『RYUJI 竜二』全国公開・公開初日舞台挨拶\nRYUKI 映画初出演（宮内 役）／舞台挨拶に登壇",
       "img": [
+        "images/2026-10-30-e642-3.jpg",
         "images/2026-10-30-e642-2.jpg"
       ],
       "src": [
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/news/5498/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2116123317795254749"
         },
         {
           "name": "公式X",
@@ -9526,7 +10631,8 @@
       ],
       "t": "「15th Anniversary テレビ朝日ドリームフェスティバル2026」",
       "img": [
-        "images/2026-11-23-e546-2.jpg"
+        "images/2026-11-23-e546-2.jpg",
+        "images/2026-11-23-e546-3.jpg"
       ],
       "src": [
         {
@@ -9540,6 +10646,10 @@
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2124834221000901006"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2125777530422731243"
         }
       ]
     },
@@ -10096,7 +11206,20 @@
         "出演"
       ],
       "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン2 第1回 地上波放送",
-      "img": []
+      "img": [
+        "images/2026-07-08-d106.jpg",
+        "images/2026-07-08-d106-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2075070270310904156"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2075070446031303118"
+        }
+      ]
     },
     {
       "id": "d107",
@@ -10989,12 +12112,17 @@
       ],
       "t": "TBS「CDTVライブ！ライブ！」\n「Touch」フルサイズ披露／「名曲ライブ！ライブ！」KAIRYU・NAOYA「奏」（スキマスイッチ）披露",
       "img": [
-        "images/2026-11-09-e658.jpg"
+        "images/2026-11-09-e658.jpg",
+        "images/2026-11-09-e658-2.jpg"
       ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2119760915595747729"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2119760664101060850"
         }
       ]
     },
@@ -11086,12 +12214,17 @@
       ],
       "t": "東海テレビ・フジテレビ系「再生のウズメ」\n最終回 EIKI カメオ出演",
       "img": [
+        "images/2026-12-05-e663-2.jpg",
         "images/2026-12-05-e663.jpg"
       ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2118661290050871421"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2129560303650410520"
         }
       ],
       "m": [
@@ -11453,9 +12586,14 @@
       ],
       "t": "日本テレビ「ベストアーティスト2026」\n5時間生放送（16:00〜17:00／19:00〜22:54）",
       "img": [
+        "images/2026-11-28-e680-2.jpg",
         "images/2026-11-28-e680.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2126586897380090031"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2123703079946314236"
@@ -11496,9 +12634,19 @@
       ],
       "t": "NHK総合「Venue101」\n23:00〜23:30",
       "img": [
+        "images/2026-11-28-e682-2.jpg",
+        "images/2026-11-28-e682-3.jpg",
         "images/2026-11-28-e682.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2126685768005689714"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2129157224148971522"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2124148328178778608"
@@ -11559,9 +12707,14 @@
       ],
       "t": "映画『ワンダンス』公開記念舞台挨拶\nRAN 登壇（厳島伊折 役）",
       "img": [
+        "images/2026-11-28-e685-2.jpg",
         "images/2026-11-28-e685.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2126538960919007519"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2124699098553176132"
@@ -11743,6 +12896,1804 @@
         {
           "name": "MTV JAPAN公式X",
           "url": "https://x.com/MTV_JAPAN/status/2127236176637526252"
+        }
+      ]
+    },
+    {
+      "id": "e695",
+      "d": "2026-12-06",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "EIKI 25歳の誕生日",
+      "img": [
+        "images/2026-12-06-e695.jpg",
+        "images/2026-12-06-e695-2.jpg",
+        "images/2026-12-06-e695-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2129229324226351547"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e696",
+      "d": "2023-08-23",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RAN 21歳の誕生日",
+      "img": [
+        "images/2023-08-23-e696.jpg",
+        "images/2023-08-23-e696-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1694001478837686297"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e697",
+      "d": "2023-10-04",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RYUKI 19歳の誕生日",
+      "img": [
+        "images/2023-10-04-e697.jpg",
+        "images/2023-10-04-e697-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1709221770425741607"
+        }
+      ],
+      "m": [
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e698",
+      "d": "2023-10-22",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "KAIRYU 23歳の誕生日",
+      "img": [
+        "images/2023-10-22-e698.jpg",
+        "images/2023-10-22-e698-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1715744751951937890"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e699",
+      "d": "2023-10-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "TAKUTO 25歳の誕生日",
+      "img": [
+        "images/2023-10-28-e699.jpg",
+        "images/2023-10-28-e699-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1717919089426043281"
+        }
+      ],
+      "m": [
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e700",
+      "d": "2023-12-06",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "EIKI 22歳の誕生日",
+      "img": [],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e701",
+      "d": "2023-12-26",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "SEITO 22歳の誕生日",
+      "img": [],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e702",
+      "d": "2024-01-01",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "HAYATO 19歳の誕生日",
+      "img": [
+        "images/2024-01-01-e702.jpg",
+        "images/2024-01-01-e702-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1741474317031150064"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e703",
+      "d": "2024-04-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "NAOYA 21歳の誕生日",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1784525464247349664"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e704",
+      "d": "2024-08-23",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RAN 22歳の誕生日",
+      "img": [
+        "images/2024-08-23-e704.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1826816633425592356"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e705",
+      "d": "2024-10-04",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RYUKI 20歳の誕生日",
+      "img": [
+        "images/2024-10-04-e705.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1842036928323125597"
+        }
+      ],
+      "m": [
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e706",
+      "d": "2024-10-22",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "KAIRYU 24歳の誕生日",
+      "img": [
+        "images/2024-10-22-e706.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1848559914077106268"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e707",
+      "d": "2024-10-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "TAKUTO 26歳の誕生日",
+      "img": [
+        "images/2024-10-28-e707.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1850553072680050992"
+        }
+      ],
+      "m": [
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e708",
+      "d": "2024-12-06",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "EIKI 23歳の誕生日",
+      "img": [
+        "images/2024-12-06-e708.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1864686175018942744"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e709",
+      "d": "2024-12-26",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "SEITO 23歳の誕生日",
+      "img": [
+        "images/2024-12-26-e709.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1871933923573272601"
+        }
+      ],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e710",
+      "d": "2025-01-01",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "HAYATO 20歳の誕生日",
+      "img": [
+        "images/2025-01-01-e710.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1874108300218032216"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e711",
+      "d": "2025-04-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "NAOYA 22歳の誕生日",
+      "img": [
+        "images/2025-04-28-e711.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1916507641456836643"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e712",
+      "d": "2025-08-23",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RAN 23歳の誕生日",
+      "img": [
+        "images/2025-08-23-e712.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1958912660046848278"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e713",
+      "d": "2025-10-04",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RYUKI 21歳の誕生日",
+      "img": [
+        "images/2025-10-04-e713.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1974127656217292946"
+        }
+      ],
+      "m": [
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e714",
+      "d": "2025-10-22",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "KAIRYU 25歳の誕生日",
+      "img": [
+        "images/2025-10-22-e714.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1980650648090911177"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e715",
+      "d": "2025-10-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "TAKUTO 27歳の誕生日",
+      "img": [
+        "images/2025-10-28-e715.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1982824809903149367"
+        }
+      ],
+      "m": [
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e716",
+      "d": "2025-12-06",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "EIKI 24歳の誕生日",
+      "img": [
+        "images/2025-12-06-e716.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1996957798253416852"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e717",
+      "d": "2025-12-26",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "SEITO 24歳の誕生日",
+      "img": [
+        "images/2025-12-26-e717.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2004205508950192424"
+        }
+      ],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e718",
+      "d": "2026-01-01",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "HAYATO 21歳の誕生日",
+      "img": [
+        "images/2026-01-01-e718.jpg",
+        "images/2026-01-01-e718-2.jpg",
+        "images/2026-01-01-e718-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2006379893542809972"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e719",
+      "d": "2026-04-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "NAOYA 23歳の誕生日",
+      "img": [
+        "images/2026-04-28-e719.jpg",
+        "images/2026-04-28-e719-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2048779201873125882"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e720",
+      "d": "2026-08-23",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RAN 24歳の誕生日",
+      "img": [
+        "images/2026-08-23-e720.jpg",
+        "images/2026-08-23-e720-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2091201709037199374"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e721",
+      "d": "2026-10-04",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RYUKI 22歳の誕生日",
+      "img": [
+        "images/2026-10-04-e721.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2106398881269367226"
+        }
+      ],
+      "m": [
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e722",
+      "d": "2026-10-22",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "KAIRYU 26歳の誕生日",
+      "img": [
+        "images/2026-10-22-e722.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2112921859788304796"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e723",
+      "d": "2026-10-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "TAKUTO 28歳の誕生日",
+      "img": [
+        "images/2026-10-28-e723.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2115096190492832142"
+        }
+      ],
+      "m": [
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e724",
+      "d": "2023-06-05",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "映画『リトル・マーメイド』試写",
+      "img": [
+        "images/2023-06-05-e724.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1665644040258310148"
+        }
+      ]
+    },
+    {
+      "id": "e725",
+      "d": "2023-09-04",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "LIL LEAGUE from EXILE TRIBE とTikTokコラボ\nNAOYA・RYUKI",
+      "img": [
+        "images/2023-09-04-e725.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1698625978850017604"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e726",
+      "d": "2023-09-09",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『Carnival』発売記念オンライントークイベント",
+      "img": [
+        "images/2023-09-09-e726.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1700479172911742983"
+        }
+      ]
+    },
+    {
+      "id": "e727",
+      "d": "2023-09-17",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『ディズニー・オン・アイス 2023「100 Years of Wonder」』",
+      "img": [
+        "images/2023-09-17-e727.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1703375748214731165"
+        }
+      ]
+    },
+    {
+      "id": "e728",
+      "d": "2023-11-08",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "映画『マーベルズ』試写",
+      "img": [
+        "images/2023-11-08-e728.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1722218658762506367"
+        }
+      ]
+    },
+    {
+      "id": "e729",
+      "d": "2023-12-11",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "「東京コミコン2023」",
+      "img": [
+        "images/2023-12-11-e729.jpg",
+        "images/2023-12-11-e729-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1734151040704930083"
+        }
+      ]
+    },
+    {
+      "id": "e730",
+      "d": "2024-09-21",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "フジテレビ「MUSIC FAIR」",
+      "img": [
+        "images/2024-09-21-e730.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1837424027066916901"
+        }
+      ]
+    },
+    {
+      "id": "e731",
+      "d": "2024-11-03",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "Lucky FM「レバレジーズ presents MUSIC COUNTDOWN 10＆10」\nSEITO・RYUKI 出演",
+      "img": [
+        "images/2024-11-03-e731.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1852991667856650627"
+        }
+      ],
+      "m": [
+        "SEITO",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e732",
+      "d": "2024-12-05",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "NACK5「エネクル presents まいにちザキヤマ」\nKAIRYU・RYUKI 出演",
+      "img": [
+        "images/2024-12-05-e732.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1864596071093272661"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e733",
+      "d": "2024-12-14",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FMヨコハマ「startline」\nNAOYA・RAN ゲスト出演",
+      "img": [
+        "images/2024-12-14-e733.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1867904332336893974"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "RAN"
+      ]
+    },
+    {
+      "id": "e734",
+      "d": "2025-02-08",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "NHK総合「第6回全日本ブレイキン選手権」\nSEITO コメント出演「踊ろう、あなたらしく。」",
+      "img": [
+        "images/2025-02-08-e734.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1890247011074732364"
+        }
+      ],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e735",
+      "d": "2025-04-09",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "tbc東北放送「GOGOはみみこい ラジオな気分」\nRYUKI・HAYATO 出演",
+      "img": [
+        "images/2025-04-09-e735.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1909861529102827766"
+        }
+      ],
+      "m": [
+        "RYUKI",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e736",
+      "d": "2025-04-09",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "Date fm「RAD 〜Radio All Day」\nRYUKI・HAYATO 出演",
+      "img": [
+        "images/2025-04-09-e736.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1909874658444554422"
+        }
+      ],
+      "m": [
+        "RYUKI",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e737",
+      "d": "2025-04-10",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "Date fm「SOUND GENIC」\nRYUKI・HAYATO 出演",
+      "img": [
+        "images/2025-04-10-e737.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1910202939328651688"
+        }
+      ],
+      "m": [
+        "RYUKI",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e738",
+      "d": "2025-04-10",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "ZIP-FM「palette」\nNAOYA・EIKI 出演",
+      "img": [
+        "images/2025-04-10-e738.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1910304301567590634"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e739",
+      "d": "2025-04-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM大阪「LOVE FLAP」\nKAIRYU・SEITO 出演",
+      "img": [
+        "images/2025-04-17-e739.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1912727468009824722"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e740",
+      "d": "2025-04-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "CBCラジオ「酒井直斗のラジノート」\nNAOYA・EIKI インタビュー出演",
+      "img": [
+        "images/2025-04-17-e740.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1912752822619410580"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e741",
+      "d": "2025-04-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "Kiss FM KOBE「Kiss Music Presenter」\nKAIRYU・SEITO 出演",
+      "img": [
+        "images/2025-04-17-e741.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1912789880888840687"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e742",
+      "d": "2025-04-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM802「EVENING TAP」\nKAIRYU・SEITO 出演",
+      "img": [
+        "images/2025-04-17-e742.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1912851917589692696"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e743",
+      "d": "2025-04-18",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM802「BRIGHT MORNING」\nKAIRYU・SEITO 出演",
+      "img": [
+        "images/2025-04-18-e743.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1913085162826637370"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e744",
+      "d": "2025-04-29",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "NHK-FM「世界に羽ばたけ！ボーイズグループ三昧 リターンズ」\nNAOYA・SEITO・TAKUTO 出演",
+      "img": [
+        "images/2025-04-29-e744.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1917129333157859419"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "SEITO",
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e745",
+      "d": "2025-08-01",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "「dip BATTLES ONE-MAN LIVE -MAX DECIBEL-」\nRAN シークレットゲスト",
+      "img": [
+        "images/2025-08-01-e745.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1951267341007986767"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e746",
+      "d": "2025-10-21",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBS/TBS ドラマイズム「君がトクベツ」\n第6話 / NAOYA",
+      "img": [
+        "images/2025-10-21-e746.jpg",
+        "images/2025-10-21-e746-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1980850118984364076"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e747",
+      "d": "2025-10-24",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第1話先行上映・完成披露トークイベント / NAOYA",
+      "img": [
+        "images/2025-10-24-e747.jpg",
+        "images/2025-10-24-e747-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1981711304676266052"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e748",
+      "d": "2025-10-28",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBS/TBS ドラマイズム「君がトクベツ」\n第7話 / NAOYA",
+      "img": [
+        "images/2025-10-28-e748.jpg",
+        "images/2025-10-28-e748-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1983383322274193648"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e749",
+      "d": "2025-10-29",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「DayDay.」\nNAOYA 出演",
+      "img": [
+        "images/2025-10-29-e749.jpg",
+        "images/2025-10-29-e749-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1983398734647177331"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e750",
+      "d": "2025-11-04",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBS/TBS ドラマイズム「君がトクベツ」\n第8話 / NAOYA",
+      "img": [
+        "images/2025-11-04-e750.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1985897294450057686"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e751",
+      "d": "2025-11-05",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第2話 / NAOYA",
+      "img": [
+        "images/2025-11-05-e751.jpg",
+        "images/2025-11-05-e751-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1986278691480240430"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e752",
+      "d": "2025-11-11",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBS/TBS ドラマイズム「君がトクベツ」\n最終話 / NAOYA",
+      "img": [
+        "images/2025-11-11-e752.jpg",
+        "images/2025-11-11-e752-2.jpg",
+        "images/2025-11-11-e752-3.jpg",
+        "images/2025-11-11-e752-4.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1988441623014109530"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e753",
+      "d": "2025-11-12",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第3話 / NAOYA",
+      "img": [
+        "images/2025-11-12-e753.jpg",
+        "images/2025-11-12-e753-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1988804021558132942"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e754",
+      "d": "2025-11-15",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "J-WAVE「KDDI LINKSCAPE」\nRAN・HAYATO 出演",
+      "img": [
+        "images/2025-11-15-e754.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1989657751988179153"
+        }
+      ],
+      "m": [
+        "RAN",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e755",
+      "d": "2025-11-19",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第4話 / NAOYA",
+      "img": [
+        "images/2025-11-19-e755.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1991341143150456980"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e756",
+      "d": "2025-11-26",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第5話 / NAOYA",
+      "img": [
+        "images/2025-11-26-e756.jpg",
+        "images/2025-11-26-e756-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1993884989981651089"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e757",
+      "d": "2025-12-05",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『ズートピア2』前夜祭\nHAYATO ご招待",
+      "img": [
+        "images/2025-12-05-e757.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1996942039725101178"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e758",
+      "d": "2025-12-06",
+      "e": null,
+      "k": [
+        "配信"
+      ],
+      "t": "YouTube「MAZZEL COLOR」\nEIKI「虹」",
+      "img": [
+        "images/2025-12-06-e758.jpg",
+        "images/2025-12-06-e758-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1997315587232669721"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e759",
+      "d": "2025-12-10",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第7話 / NAOYA",
+      "img": [
+        "images/2025-12-10-e759.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1998959600541028372"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e760",
+      "d": "2025-12-17",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n第8話 / NAOYA",
+      "img": [
+        "images/2025-12-17-e760.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2001505992459383080"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e761",
+      "d": "2025-12-20",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MBSラジオ「&TEAM TAKIのTAKIがキタ！」\nKAIRYU・RYUKI 出演",
+      "img": [
+        "images/2025-12-20-e761.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2002583766502654151"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e762",
+      "d": "2025-12-24",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ ドラマ「セラピーゲーム」\n最終回 / NAOYA",
+      "img": [
+        "images/2025-12-24-e762.jpg",
+        "images/2025-12-24-e762-2.jpg",
+        "images/2025-12-24-e762-3.jpg",
+        "images/2025-12-24-e762-4.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2004061008412004779"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e763",
+      "d": "2026-04-13",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TOKAI RADIO「LIFE HACKERS!」\nNAOYA・HAYATO 出演",
+      "img": [
+        "images/2026-04-13-e763.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2043547689800073722"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e764",
+      "d": "2026-04-13",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "ZIP-FM「palette」\nNAOYA・HAYATO 出演",
+      "img": [
+        "images/2026-04-13-e764.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2043619684759765450"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e765",
+      "d": "2026-04-14",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM AICHI「EVENING STREET」\nNAOYA・HAYATO 出演",
+      "img": [
+        "images/2026-04-14-e765.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2044000460999405654"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e766",
+      "d": "2026-04-15",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "LOVE FM「music × serendipity」\nKAIRYU・RYUKI 出演",
+      "img": [
+        "images/2026-04-15-e766.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2044387424445645189"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e767",
+      "d": "2026-04-15",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM FUKUOKA「Hyper Night Program GOW!!」\nKAIRYU・RYUKI 出演",
+      "img": [
+        "images/2026-04-15-e767.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2044401876977045678"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e768",
+      "d": "2026-04-19",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TBSラジオ「杉本琢弥のVAVAVA」\nRAN・RYUKI・TAKUTO 出演",
+      "img": [
+        "images/2026-04-19-e768.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2045845024169177190"
+        }
+      ],
+      "m": [
+        "RAN",
+        "RYUKI",
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e769",
+      "d": "2026-04-24",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM802「BRIGHT MORNING」\nRAN・SEITO 出演",
+      "img": [
+        "images/2026-04-24-e769.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2047519462325461326"
+        }
+      ],
+      "m": [
+        "RAN",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e770",
+      "d": "2026-04-26",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "FM802「OSAKAN HOT 100」\nRAN・SEITO 出演",
+      "img": [
+        "images/2026-04-26-e770.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2048585966097707207"
+        }
+      ],
+      "m": [
+        "RAN",
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e771",
+      "d": "2026-05-12",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「DayDay.」\nEIKI 出演",
+      "img": [
+        "images/2026-05-12-e771.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2054030637578039577"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e772",
+      "d": "2026-05-30",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "「Banquet」オンラインイベント",
+      "img": [
+        "images/2026-05-30-e772.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2060650273887203615"
+        }
+      ]
+    },
+    {
+      "id": "e773",
+      "d": "2026-06-15",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「ZIP!」\nNAOYA 出演",
+      "img": [
+        "images/2026-06-15-e773.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2066340553474945498"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e774",
+      "d": "2026-06-30",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『トイ・ストーリー5』ジャパンプレミア\nKAIRYU ご招待",
+      "img": [
+        "images/2026-06-30-e774.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2071916443873210579"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e775",
+      "d": "2026-07-21",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「ZIP!」\nNAOYA 出演",
+      "img": [
+        "images/2026-07-21-e775.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2079402214121259436"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e776",
+      "d": "2026-07-23",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "PiXXiE「tsk」Music Video\nEIKI 出演",
+      "img": [
+        "images/2026-07-23-e776.jpg",
+        "images/2026-07-23-e776-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2080269683241177405"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e777",
+      "d": "2026-08-08",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "『ハイキュー!! オンザコート』\nRAN・EIKI ご招待",
+      "img": [
+        "images/2026-08-08-e777.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2086097601670078948"
+        }
+      ],
+      "m": [
+        "RAN",
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e778",
+      "d": "2026-08-20",
+      "e": null,
+      "k": [
+        "配信"
+      ],
+      "t": "YouTube「MAZZEL COLOR」\nHAYATO with 清水美依紗「Start of Something New」",
+      "img": [
+        "images/2026-08-20-e778.jpg",
+        "images/2026-08-20-e778-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2090262079710371955"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e779",
+      "d": "2026-09-06",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "「MAZZEL 1st photobook with ZEAL」発売記念トークショー",
+      "img": [
+        "images/2026-09-06-e779.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2096517165394608561"
         }
       ]
     }
