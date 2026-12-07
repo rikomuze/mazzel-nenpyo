@@ -6605,9 +6605,14 @@
       ],
       "t": "NHK総合「第7回全日本ブレイキン選手権」",
       "img": [
-        "images/2026-03-01-e408.jpg"
+        "images/2026-03-01-e408.jpg",
+        "images/2026-03-01-e408-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2030214655084552542"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5006/"
@@ -6732,6 +6737,12 @@
       "t": "「D.U.N.K. Showcase in K-Arena Yokohama 2026」DAY1",
       "img": [
         "images/2026-03-13-e415.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2032423354716868879"
+        }
       ]
     },
     {
@@ -6743,7 +6754,23 @@
       ],
       "t": "「D.U.N.K. Showcase in K-Arena Yokohama 2026」DAY2",
       "img": [
-        "images/2026-03-14-e416.jpg"
+        "images/2026-03-14-e416.jpg",
+        "images/2026-03-14-e416-2.jpg",
+        "images/2026-03-14-e416-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2032790572965179701"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2033163012182540742"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2038228942063292586"
+        }
       ]
     },
     {
@@ -6755,7 +6782,18 @@
       ],
       "t": "「D.U.N.K. Showcase in K-Arena Yokohama 2026」DAY3",
       "img": [
-        "images/2026-03-15-e417.jpg"
+        "images/2026-03-15-e417.jpg",
+        "images/2026-03-15-e417-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2033168413271654609"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2037490738179752191"
+        }
       ]
     },
     {
@@ -6784,6 +6822,12 @@
       "t": "平安神宮御鎮座百三十年記念 MAZZEL奉納Special Live\n平安神宮",
       "img": [
         "images/2026-03-20-e420.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2035344878704689428"
+        }
       ]
     },
     {
@@ -6871,6 +6915,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2037757517359632411"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5074/"
         }
@@ -6888,6 +6936,10 @@
         "images/2026-03-28-e428.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2037839615588282642"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5081/"
@@ -6910,6 +6962,10 @@
         "images/2026-03-28-e432.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2037765220064793037"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5105/"
@@ -6951,6 +7007,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2038619029561348365"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5063/"
         }
@@ -6968,6 +7028,10 @@
         "images/2026-03-30-e434.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2038431972608110971"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5119/"
@@ -6990,6 +7054,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2038962789558174021"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/3612/"
         }
@@ -7004,9 +7072,19 @@
       ],
       "t": "テレビ朝日「ミュージックステーションDREAM LIVE 春の3時間30分スペシャル」",
       "img": [
+        "images/2026-04-03-e421-2.jpg",
+        "images/2026-04-03-e421-3.jpg",
         "images/2026-04-03-e421.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2040050433872511146"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2045438314782863557"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5072/"
@@ -7050,9 +7128,18 @@
       ],
       "t": "NHK総合「Venue101」",
       "img": [
-        "images/2026-04-04-e626.jpg"
+        "images/2026-04-04-e626.jpg",
+        "images/2026-04-04-e626-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2040437901109113323"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2040731178765066626"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2040376691789561926"
@@ -7087,6 +7174,10 @@
         "images/2026-04-06-e627.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2040987316559458682"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2040761369889218652"
@@ -7165,6 +7256,10 @@
         "images/2026-04-11-e441-v2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2042948022217379855"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/4972/"
@@ -7305,6 +7400,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2045470091563917546"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/live/4984/"
         }
@@ -7322,9 +7421,14 @@
       ],
       "t": "NHK「うたコン」",
       "img": [
-        "images/2026-04-21-e443.jpg"
+        "images/2026-04-21-e443.jpg",
+        "images/2026-04-21-e443-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2046845768804540812"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5187/"
@@ -7407,8 +7511,14 @@
         "出演"
       ],
       "t": "中京テレビ「あさドレ♪」",
-      "img": [],
+      "img": [
+        "images/2026-04-29-e454.jpg"
+      ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2049770800593674745"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5253/"
@@ -7427,6 +7537,10 @@
         "images/2026-04-29-e455.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2049763534364692849"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5257/"
