@@ -339,9 +339,14 @@
       ],
       "t": "NHK「Venue101」",
       "img": [
-        "images/2023-06-10-e017.jpg"
+        "images/2023-06-10-e017.jpg",
+        "images/2023-06-10-e017-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1667752684357840896"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/438/"
@@ -546,6 +551,12 @@
       "t": "「J-WAVE presents INSPIRE TOKYO 2023 ～Best Music & Market EXTRA」",
       "img": [
         "images/2023-07-17-e027.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1680902782013030401"
+        }
       ]
     },
     {
@@ -558,6 +569,12 @@
       "t": "「OSAKA GIGANTIC MUSIC FESTIVAL 2023」",
       "img": [
         "images/2023-07-22-e029.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1682659419832856578"
+        }
       ]
     },
     {
@@ -586,6 +603,12 @@
       "t": "「お台場冒険王2023 SUMMER SPLASH！めざましライブ」",
       "img": [
         "images/2023-07-27-e030.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1684445667941560321"
+        }
       ]
     },
     {
@@ -600,6 +623,10 @@
         "images/2023-08-14-e031.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1691050282656956416"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/722/"
@@ -628,6 +655,12 @@
       "t": "「SUMMER SONIC 2023 千葉」",
       "img": [
         "images/2023-08-19-e033.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1692770881708466222"
+        }
       ]
     },
     {
@@ -778,6 +811,12 @@
       "t": "「Rolling Stone Japan LIVE 2023」",
       "img": [
         "images/2023-09-03-e040.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1698300310060724383"
+        }
       ]
     },
     {
@@ -789,7 +828,18 @@
       ],
       "t": "「CDTVライブ！ライブ！フェスティバル2023」",
       "img": [
-        "images/2023-09-18-e041.jpg"
+        "images/2023-09-18-e041.jpg",
+        "images/2023-09-18-e041-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1703724294835188129"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1703723036598325688"
+        }
       ]
     },
     {
@@ -865,7 +915,14 @@
       ],
       "t": "「J-WAVE INNOVATION WORLD FESTA 2023」",
       "img": [
+        "images/2023-10-15-e051-2.jpg",
         "images/2023-10-15-e051.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1713523897671569477"
+        }
       ]
     },
     {
@@ -984,9 +1041,42 @@
       ],
       "t": "「バズリズム LIVE 2023」",
       "img": [
-        "images/2023-11-03-e056.jpg"
+        "images/2023-11-03-e056.jpg",
+        "images/2023-11-03-e056-2.jpg",
+        "images/2023-11-03-e056-3.jpg",
+        "images/2023-11-03-e056-4.jpg",
+        "images/2023-11-03-e056-5.jpg",
+        "images/2023-11-03-e056-6.jpg",
+        "images/2023-11-03-e056-7.jpg",
+        "images/2023-11-03-e056-8.jpg",
+        "images/2023-11-03-e056-9.jpg",
+        "images/2023-11-03-e056-10.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720729848711446947"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720439435177730223"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720729597082247333"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720729345814340013"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720729093858017426"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1720728842359222553"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/1315/"
@@ -1058,9 +1148,35 @@
       ],
       "t": "読売テレビ「ベストヒット歌謡祭2023」",
       "img": [
-        "images/2023-11-16-e055.jpg"
+        "images/2023-11-16-e055.jpg",
+        "images/2023-11-16-e055-2.jpg",
+        "images/2023-11-16-e055-3.jpg",
+        "images/2023-11-16-e055-4.jpg",
+        "images/2023-11-16-e055-5.jpg",
+        "images/2023-11-16-e055-6.jpg",
+        "images/2023-11-16-e055-7.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725422967428153809"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725421989203181790"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725421666631864586"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725422207734817113"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1725423944839385206"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/1307/"
@@ -1144,7 +1260,57 @@
       ],
       "t": "「D.U.N.K. Showcase in KYOCERA DOME OSAKA」",
       "img": [
-        "images/2023-12-02-e063.jpg"
+        "images/2023-12-02-e063.jpg",
+        "images/2023-12-02-e063-2.jpg",
+        "images/2023-12-02-e063-3.jpg",
+        "images/2023-12-02-e063-4.jpg",
+        "images/2023-12-02-e063-5.jpg",
+        "images/2023-12-02-e063-6.jpg",
+        "images/2023-12-02-e063-7.jpg",
+        "images/2023-12-02-e063-8.jpg",
+        "images/2023-12-02-e063-9.jpg",
+        "images/2023-12-02-e063-10.jpg",
+        "images/2023-12-02-e063-11.jpg",
+        "images/2023-12-02-e063-12.jpg",
+        "images/2023-12-02-e063-13.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731130380390965448"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731570027688517637"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731130128875602428"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1730940107816071660"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731570279439343785"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731569272499880300"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731569524254912828"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731129877242265846"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1731569022636884170"
+        }
       ]
     },
     {
@@ -1204,9 +1370,14 @@
       ],
       "t": "TBS「CDTVライブ！ライブ！年越しスペシャル！2023→2024」",
       "img": [
+        "images/2023-12-31-e066-2.jpg",
         "images/2023-12-31-e066.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1741625284854501420"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/1402/"
