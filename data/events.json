@@ -4356,6 +4356,12 @@
       "t": "「OSAKA MUSIC LOVER -PASSION-」",
       "img": [
         "images/2025-06-05-e264.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1930611501087248620"
+        }
       ]
     },
     {
@@ -4389,9 +4395,14 @@
       ],
       "t": "TBS「それSnow Manにやらせて下さい」",
       "img": [
+        "images/2025-06-06-e252-2.jpg",
         "images/2025-06-06-e252.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1930961463658811767"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4422/"
@@ -4629,6 +4640,12 @@
       "img": [
         "images/2025-07-12-e283.jpg"
       ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1943802554225504672"
+        }
+      ],
       "m": [
         "KAIRYU",
         "SEITO"
@@ -4645,9 +4662,27 @@
       "img": [
         "images/2025-07-19-e287.jpg",
         "images/2025-07-19-e287-2.jpg",
-        "images/2025-07-19-e286.jpg"
+        "images/2025-07-19-e286.jpg",
+        "images/2025-07-19-e287-3.jpg",
+        "images/2025-07-19-e287-4.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1946556992254005533"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1946887667859554787"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1947520426764112331"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1947533721818829201"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4471/"
@@ -4680,6 +4715,12 @@
       "t": "「NUMBER SHOT2025」",
       "img": [
         "images/2025-07-21-e288.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1947224658044153877"
+        }
       ]
     },
     {
@@ -4820,6 +4861,12 @@
       "t": "「LuckyFes'25」",
       "img": [
         "images/2025-08-09-e298.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1954081526364389513"
+        }
       ]
     },
     {
@@ -4867,6 +4914,12 @@
       "t": "「SUMMER SONIC 2025 OSAKA」",
       "img": [
         "images/2025-08-16-e301.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1956584597573234691"
+        }
       ]
     },
     {
@@ -4879,6 +4932,12 @@
       "t": "「SUMMER SONIC 2025 TOKYO」",
       "img": [
         "images/2025-08-17-e302.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1956931452173681013"
+        }
       ]
     },
     {
@@ -4954,6 +5013,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1960178770163499316"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4538/"
         }
@@ -5003,7 +5066,18 @@
       ],
       "t": "「a-nation 2025」",
       "img": [
-        "images/2025-08-30-e312.jpg"
+        "images/2025-08-30-e312.jpg",
+        "images/2025-08-30-e312-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1961680075562365237"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1962420330393411984"
+        }
       ]
     },
     {
@@ -5068,9 +5142,28 @@
       ],
       "t": "「マイナビ TGC 2025 A/W」\nNAOYA 出演",
       "img": [
-        "images/2025-09-06-e614.jpg"
+        "images/2025-09-06-e614.jpg",
+        "images/2025-09-06-e614-2.jpg",
+        "images/2025-09-06-e614-3.jpg",
+        "images/2025-09-06-e614-4.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1964282406191714802"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1964294248846725233"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1965345255538180506"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1965348778963312917"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/4608/"
@@ -5118,6 +5211,12 @@
       "t": "「TOMAKOMAI MIRAI FEST 2025」",
       "img": [
         "images/2025-09-14-e317.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1967145123156046115"
+        }
       ]
     },
     {
