@@ -8939,9 +8939,14 @@
       ],
       "t": "日本テレビ「沸騰ワード10」",
       "img": [
+        "images/2026-10-09-e520-2.jpg",
         "images/2026-10-09-e520.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2108539119400030616"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5659/"
@@ -9000,9 +9005,14 @@
       ],
       "t": "「BMSG FES'26」お台場BMSG FES特設会場 DAY3",
       "img": [
+        "images/2026-10-12-e525-2.jpg",
         "images/2026-10-12-e525.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2109620063787766258"
+        },
         {
           "name": "Wikipedia",
           "url": "https://ja.wikipedia.org/wiki/MAZZEL"
@@ -9110,9 +9120,14 @@
       ],
       "t": "TBS「よるのブランチ」\nKAIRYU・SEITO・RYUKI・TAKUTO 出演",
       "img": [
+        "images/2026-10-22-e529-2.jpg",
         "images/2026-10-22-e529.jpg"
       ],
       "src": [
+        {
+          "name": "公式",
+          "url": "https://x.com/mazzel_official/status/2113151125834895444"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5701/"
@@ -9134,7 +9149,14 @@
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nLINE CUBE SHIBUYA",
       "img": [
+        "images/2026-10-22-e533-2.jpg",
         "images/2026-10-22-e533.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2113251375123669166"
+        }
       ]
     },
     {
@@ -9168,9 +9190,14 @@
       ],
       "t": "NHK Eテレ / NHK ONE「沼にハマってきいてみた」\nRYUKI・EIKI 出演",
       "img": [
+        "images/2026-10-24-e535-2.jpg",
         "images/2026-10-24-e535.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2113961016166162643"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/5725/"
@@ -9190,7 +9217,14 @@
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nカナモトホール",
       "img": [
+        "images/2026-10-24-e537-2.jpg",
         "images/2026-10-24-e537.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2113956220939989316"
+        }
       ]
     },
     {
@@ -9202,7 +9236,14 @@
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n函館サーモン・まるなまホール",
       "img": [
+        "images/2026-10-25-e538-2.jpg",
         "images/2026-10-25-e538.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2114305971581300894"
+        }
       ]
     },
     {
@@ -9344,12 +9385,17 @@
       ],
       "t": "映画『RYUJI 竜二』全国公開・公開初日舞台挨拶\nRYUKI 映画初出演（宮内 役）／舞台挨拶に登壇",
       "img": [
+        "images/2026-10-30-e642-3.jpg",
         "images/2026-10-30-e642-2.jpg"
       ],
       "src": [
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/news/5498/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2116123317795254749"
         },
         {
           "name": "公式X",
@@ -9526,7 +9572,8 @@
       ],
       "t": "「15th Anniversary テレビ朝日ドリームフェスティバル2026」",
       "img": [
-        "images/2026-11-23-e546-2.jpg"
+        "images/2026-11-23-e546-2.jpg",
+        "images/2026-11-23-e546-3.jpg"
       ],
       "src": [
         {
@@ -9540,6 +9587,10 @@
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2124834221000901006"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2125777530422731243"
         }
       ]
     },
@@ -10989,12 +11040,17 @@
       ],
       "t": "TBS「CDTVライブ！ライブ！」\n「Touch」フルサイズ披露／「名曲ライブ！ライブ！」KAIRYU・NAOYA「奏」（スキマスイッチ）披露",
       "img": [
-        "images/2026-11-09-e658.jpg"
+        "images/2026-11-09-e658.jpg",
+        "images/2026-11-09-e658-2.jpg"
       ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2119760915595747729"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2119760664101060850"
         }
       ]
     },
@@ -11458,9 +11514,14 @@
       ],
       "t": "日本テレビ「ベストアーティスト2026」\n5時間生放送（16:00〜17:00／19:00〜22:54）",
       "img": [
+        "images/2026-11-28-e680-2.jpg",
         "images/2026-11-28-e680.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2126586897380090031"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2123703079946314236"
@@ -11501,9 +11562,19 @@
       ],
       "t": "NHK総合「Venue101」\n23:00〜23:30",
       "img": [
+        "images/2026-11-28-e682-2.jpg",
+        "images/2026-11-28-e682-3.jpg",
         "images/2026-11-28-e682.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2126685768005689714"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2129157224148971522"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2124148328178778608"
@@ -11564,9 +11635,14 @@
       ],
       "t": "映画『ワンダンス』公開記念舞台挨拶\nRAN 登壇（厳島伊折 役）",
       "img": [
+        "images/2026-11-28-e685-2.jpg",
         "images/2026-11-28-e685.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2126538960919007519"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2124699098553176132"
