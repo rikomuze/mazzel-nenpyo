@@ -1266,7 +1266,14 @@
       ],
       "t": "「BEAT AX Vol.2」DAY2",
       "img": [
+        "images/2024-01-17-e071-2.jpg",
         "images/2024-01-17-e071.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1747627332939272434"
+        }
       ]
     },
     {
@@ -1295,6 +1302,12 @@
       "t": "「FUKUOKA MUSIC FES.2024」",
       "img": [
         "images/2024-01-20-e072.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1748704430453641564"
+        }
       ]
     },
     {
@@ -1339,6 +1352,12 @@
       "t": "「めざましテレビ30周年フェス in 福岡」",
       "img": [
         "images/2024-02-24-e076.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1761348998814982590"
+        }
       ]
     },
     {
@@ -1449,6 +1468,12 @@
       "t": "「STARLIGHT+ 2024」",
       "img": [
         "images/2024-03-16-e083.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1768993117968207875"
+        }
       ]
     },
     {
@@ -1815,6 +1840,12 @@
       "t": "「TGC KUMAMOTO 2024」",
       "img": [
         "images/2024-04-13-e104.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1779143752734462256"
+        }
       ]
     },
     {
@@ -1914,6 +1945,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1784928117599146315"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/2587/"
         }
@@ -1971,6 +2006,10 @@
         "images/2024-05-14-e109.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1790357643992945072"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/2680/"
@@ -2039,6 +2078,10 @@
         "images/2024-05-27-e114.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1795077622919053814"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/2740/"
@@ -2339,6 +2382,12 @@
       "t": "「OSAKA GIGANTIC MUSIC FESTIVAL 2024」",
       "img": [
         "images/2024-07-20-e131.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1814614981578563858"
+        }
       ]
     },
     {
@@ -2350,9 +2399,14 @@
       ],
       "t": "日本テレビ「変顔スパイ」",
       "img": [
+        "images/2024-07-21-e129-2.jpg",
         "images/2024-07-21-e129.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1814903633873395738"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3169/"
@@ -2420,6 +2474,12 @@
       "t": "「s**t kingz Fes 2024 ももたろう」",
       "img": [
         "images/2024-07-27-e138.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1817184948106719285"
+        }
       ]
     },
     {
@@ -2432,6 +2492,12 @@
       "t": "「XD World Music Festival」",
       "img": [
         "images/2024-07-28-e139.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1817545557893890321"
+        }
       ]
     },
     {
@@ -2539,6 +2605,12 @@
       "t": "「お台場冒険王2024 めざましライブ」",
       "img": [
         "images/2024-08-11-e145.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1822575504660295706"
+        }
       ]
     },
     {
@@ -2682,6 +2754,10 @@
       ],
       "src": [
         {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1828190687088796009"
+        },
+        {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3320/"
         }
@@ -2696,9 +2772,14 @@
       ],
       "t": "NHK「Venue101」",
       "img": [
+        "images/2024-08-31-e151-2.jpg",
         "images/2024-08-31-e151.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1830055473871274015"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3356/"
@@ -2714,7 +2795,14 @@
       ],
       "t": "「a-nation 2024」",
       "img": [
+        "images/2024-09-01-e153-2.jpg",
         "images/2024-09-01-e153.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1830177291533763057"
+        }
       ]
     },
     {
@@ -2758,9 +2846,14 @@
       ],
       "t": "NHK「うたコン」",
       "img": [
+        "images/2024-09-10-e155-2.jpg",
         "images/2024-09-10-e155.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1833471733799571644"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3386/"
@@ -2950,6 +3043,12 @@
       "t": "「The Performance Zero」",
       "img": [
         "images/2024-10-05-e165.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1842761710756585979"
+        }
       ]
     },
     {
@@ -2962,6 +3061,12 @@
       "t": "「TOKYO ISLAND 2024」",
       "img": [
         "images/2024-10-12-e168.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1845268214718071127"
+        }
       ]
     },
     {
@@ -2974,6 +3079,12 @@
       "t": "「GFEST.2024」",
       "img": [
         "images/2024-10-13-e169.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1845379562122940739"
+        }
       ]
     },
     {
@@ -3048,6 +3159,12 @@
       "t": "「TOKYO FM LIVE INCLUSION SHIBUYA」",
       "img": [
         "images/2024-10-19-e172.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1847639871776837998"
+        }
       ]
     },
     {
@@ -3143,9 +3260,14 @@
       ],
       "t": "NHK BS「JOYNT POPS」",
       "img": [
+        "images/2024-11-16-e179-2.jpg",
         "images/2024-11-16-e179.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1857451241498157102"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3712/"
@@ -3206,6 +3328,12 @@
       "t": "「Livejack 2024 SMASH BEAT SP」",
       "img": [
         "images/2024-11-23-e180.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1860284663597793356"
+        }
       ]
     },
     {
@@ -3288,9 +3416,14 @@
       ],
       "t": "日本テレビ「有吉ゼミ」",
       "img": [
-        "images/2024-12-16-e182.jpg"
+        "images/2024-12-16-e182.jpg",
+        "images/2024-12-16-e182-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1868620841019388347"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3781/"
@@ -3310,9 +3443,14 @@
       ],
       "t": "日本テレビ「ヒルナンデス！」",
       "img": [
-        "images/2024-12-18-e184.jpg"
+        "images/2024-12-18-e184.jpg",
+        "images/2024-12-18-e184-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1869245005728284705"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3795/"
@@ -3350,9 +3488,14 @@
       ],
       "t": "TBS「CDTVライブ！ライブ！年越しスペシャル！2024→2025」",
       "img": [
+        "images/2024-12-31-e185-2.jpg",
         "images/2024-12-31-e185.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1874148106159395039"
+        },
         {
           "name": "公式",
           "url": "https://mazzel.tokyo/media/3797/"
