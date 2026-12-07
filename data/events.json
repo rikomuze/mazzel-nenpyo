@@ -11773,6 +11773,585 @@
       "m": [
         "EIKI"
       ]
+    },
+    {
+      "id": "e696",
+      "d": "2023-08-23",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RAN 21歳の誕生日",
+      "img": [
+        "images/2023-08-23-e696.jpg",
+        "images/2023-08-23-e696-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1694001478837686297"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e697",
+      "d": "2023-10-04",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RYUKI 19歳の誕生日",
+      "img": [
+        "images/2023-10-04-e697.jpg",
+        "images/2023-10-04-e697-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1709221770425741607"
+        }
+      ],
+      "m": [
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e698",
+      "d": "2023-10-22",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "KAIRYU 23歳の誕生日",
+      "img": [
+        "images/2023-10-22-e698.jpg",
+        "images/2023-10-22-e698-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1715744751951937890"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e699",
+      "d": "2023-10-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "TAKUTO 25歳の誕生日",
+      "img": [
+        "images/2023-10-28-e699.jpg",
+        "images/2023-10-28-e699-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1717919089426043281"
+        }
+      ],
+      "m": [
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e700",
+      "d": "2023-12-06",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "EIKI 22歳の誕生日",
+      "img": [],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e701",
+      "d": "2023-12-26",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "SEITO 22歳の誕生日",
+      "img": [],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e702",
+      "d": "2024-01-01",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "HAYATO 19歳の誕生日",
+      "img": [
+        "images/2024-01-01-e702.jpg",
+        "images/2024-01-01-e702-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1741474317031150064"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e703",
+      "d": "2024-04-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "NAOYA 21歳の誕生日",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1784525464247349664"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e704",
+      "d": "2024-08-23",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RAN 22歳の誕生日",
+      "img": [
+        "images/2024-08-23-e704.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1826816633425592356"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e705",
+      "d": "2024-10-04",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RYUKI 20歳の誕生日",
+      "img": [
+        "images/2024-10-04-e705.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1842036928323125597"
+        }
+      ],
+      "m": [
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e706",
+      "d": "2024-10-22",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "KAIRYU 24歳の誕生日",
+      "img": [
+        "images/2024-10-22-e706.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1848559914077106268"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e707",
+      "d": "2024-10-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "TAKUTO 26歳の誕生日",
+      "img": [
+        "images/2024-10-28-e707.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1850553072680050992"
+        }
+      ],
+      "m": [
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e708",
+      "d": "2024-12-06",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "EIKI 23歳の誕生日",
+      "img": [
+        "images/2024-12-06-e708.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1864686175018942744"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e709",
+      "d": "2024-12-26",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "SEITO 23歳の誕生日",
+      "img": [
+        "images/2024-12-26-e709.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1871933923573272601"
+        }
+      ],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e710",
+      "d": "2025-01-01",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "HAYATO 20歳の誕生日",
+      "img": [
+        "images/2025-01-01-e710.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1874108300218032216"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e711",
+      "d": "2025-04-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "NAOYA 22歳の誕生日",
+      "img": [
+        "images/2025-04-28-e711.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1916507641456836643"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e712",
+      "d": "2025-08-23",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RAN 23歳の誕生日",
+      "img": [
+        "images/2025-08-23-e712.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1958912660046848278"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e713",
+      "d": "2025-10-04",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RYUKI 21歳の誕生日",
+      "img": [
+        "images/2025-10-04-e713.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1974127656217292946"
+        }
+      ],
+      "m": [
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e714",
+      "d": "2025-10-22",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "KAIRYU 25歳の誕生日",
+      "img": [
+        "images/2025-10-22-e714.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1980650648090911177"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e715",
+      "d": "2025-10-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "TAKUTO 27歳の誕生日",
+      "img": [
+        "images/2025-10-28-e715.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1982824809903149367"
+        }
+      ],
+      "m": [
+        "TAKUTO"
+      ]
+    },
+    {
+      "id": "e716",
+      "d": "2025-12-06",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "EIKI 24歳の誕生日",
+      "img": [
+        "images/2025-12-06-e716.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/1996957798253416852"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e717",
+      "d": "2025-12-26",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "SEITO 24歳の誕生日",
+      "img": [
+        "images/2025-12-26-e717.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2004205508950192424"
+        }
+      ],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e718",
+      "d": "2026-01-01",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "HAYATO 21歳の誕生日",
+      "img": [
+        "images/2026-01-01-e718.jpg",
+        "images/2026-01-01-e718-2.jpg",
+        "images/2026-01-01-e718-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2006379893542809972"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e719",
+      "d": "2026-04-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "NAOYA 23歳の誕生日",
+      "img": [
+        "images/2026-04-28-e719.jpg",
+        "images/2026-04-28-e719-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2048779201873125882"
+        }
+      ],
+      "m": [
+        "NAOYA"
+      ]
+    },
+    {
+      "id": "e720",
+      "d": "2026-08-23",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RAN 24歳の誕生日",
+      "img": [
+        "images/2026-08-23-e720.jpg",
+        "images/2026-08-23-e720-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2091201709037199374"
+        }
+      ],
+      "m": [
+        "RAN"
+      ]
+    },
+    {
+      "id": "e721",
+      "d": "2026-10-04",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "RYUKI 22歳の誕生日",
+      "img": [
+        "images/2026-10-04-e721.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2106398881269367226"
+        }
+      ],
+      "m": [
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e722",
+      "d": "2026-10-22",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "KAIRYU 26歳の誕生日",
+      "img": [
+        "images/2026-10-22-e722.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2112921859788304796"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e723",
+      "d": "2026-10-28",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "TAKUTO 28歳の誕生日",
+      "img": [
+        "images/2026-10-28-e723.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2115096190492832142"
+        }
+      ],
+      "m": [
+        "TAKUTO"
+      ]
     }
   ]
 }
