@@ -10776,7 +10776,15 @@
         "ライブ"
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n福岡サンパレス",
-      "img": []
+      "img": [
+        "images/2026-12-07-e552.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2129914333446701146"
+        }
+      ]
     },
     {
       "id": "e553",
@@ -12569,11 +12577,21 @@
         "雑誌"
       ],
       "t": "「anan」2524号増刊 スペシャルエディション\nMAZZEL 初表紙",
-      "img": [],
+      "img": [
+        "images/2026-12-16-e679.jpg"
+      ],
       "src": [
         {
           "name": "anan公式X",
           "url": "https://x.com/anan_mag/status/2118252017730671041"
+        },
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/media/5807/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2130152379383464030"
         }
       ]
     },
@@ -14891,6 +14909,28 @@
       ],
       "m": [
         "KAIRYU"
+      ]
+    },
+    {
+      "id": "e789",
+      "d": "2027-03-20",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "「D.U.N.K. Showcase in Ariake Arena 2027」\n有明アリーナ（3/20〜3/22）",
+      "img": [
+        "images/2027-03-20-e789.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/live/5809/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2130226054489067657"
+        }
       ]
     }
   ]
