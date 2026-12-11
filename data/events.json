@@ -10794,7 +10794,15 @@
         "ライブ"
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n愛知県芸術劇場大ホール",
-      "img": []
+      "img": [
+        "images/2026-12-11-e553.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2131346196983951513"
+        }
+      ]
     },
     {
       "id": "e554",
@@ -14866,11 +14874,17 @@
         "出演"
       ],
       "t": "フジテレビ「有野屋書店 2号店」\n第2回 地上波放送（25:45〜26:15）／EIKI 副店長／ゲスト RYUKI",
-      "img": [],
+      "img": [
+        "images/2026-12-10-e786.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2129788575063642505"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2130969523561894089"
         }
       ],
       "m": [
@@ -15009,6 +15023,24 @@
         {
           "name": "ぴあ",
           "url": "https://lp.p.pia.jp/article/news/529294/index.html"
+        }
+      ]
+    },
+    {
+      "id": "e793",
+      "d": "2026-12-08",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「Only You -from MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”-」公開\nYouTube（2026年6月7日 国立代々木競技場 第一体育館のライブ映像）",
+      "img": [
+        "images/2026-12-08-e793.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2130271635622244680"
         }
       ]
     }
