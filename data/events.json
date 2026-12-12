@@ -10794,7 +10794,20 @@
         "ライブ"
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n愛知県芸術劇場大ホール",
-      "img": []
+      "img": [
+        "images/2026-12-11-e553.jpg",
+        "images/2026-12-11-e553-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2131346196983951513"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2131360074602045541"
+        }
+      ]
     },
     {
       "id": "e554",
@@ -12605,7 +12618,9 @@
       "t": "日本テレビ「ベストアーティスト2026」\n5時間生放送（16:00〜17:00／19:00〜22:54）",
       "img": [
         "images/2026-11-28-e680-2.jpg",
-        "images/2026-11-28-e680.jpg"
+        "images/2026-11-28-e680.jpg",
+        "images/2026-11-28-e680-3.jpg",
+        "images/2026-11-28-e680-4.jpg"
       ],
       "src": [
         {
@@ -12619,6 +12634,10 @@
         {
           "name": "番組公式X",
           "url": "https://x.com/musicday_ntv/status/2123702903605219837"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2131690539141476394"
         }
       ]
     },
@@ -14866,11 +14885,17 @@
         "出演"
       ],
       "t": "フジテレビ「有野屋書店 2号店」\n第2回 地上波放送（25:45〜26:15）／EIKI 副店長／ゲスト RYUKI",
-      "img": [],
+      "img": [
+        "images/2026-12-10-e786.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2129788575063642505"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2130969523561894089"
         }
       ],
       "m": [
@@ -14886,7 +14911,10 @@
         "その他"
       ],
       "t": "映画『ワンダンス』公開御礼イベント\nRAN 登壇（厳島伊折 役）／TOHOシネマズ六本木ヒルズ（11:35の回・上映後、15:20の回・上映前）",
-      "img": [],
+      "img": [
+        "images/2026-12-12-e787.jpg",
+        "images/2026-12-12-e787-2.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
@@ -14895,6 +14923,14 @@
         {
           "name": "映画公式",
           "url": "https://happinet-phantom.com/wandance/news/250/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2131666568258163043"
+        },
+        {
+          "name": "映画『ワンダンス』公式X",
+          "url": "https://x.com/wandance_movie/status/2131675525207011662"
         }
       ],
       "m": [
@@ -15009,6 +15045,24 @@
         {
           "name": "ぴあ",
           "url": "https://lp.p.pia.jp/article/news/529294/index.html"
+        }
+      ]
+    },
+    {
+      "id": "e793",
+      "d": "2026-12-08",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「Only You -from MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”-」公開\nYouTube（2026年6月7日 国立代々木競技場 第一体育館のライブ映像）",
+      "img": [
+        "images/2026-12-08-e793.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2130271635622244680"
         }
       ]
     }
