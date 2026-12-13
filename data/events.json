@@ -14945,7 +14945,10 @@
         "出演"
       ],
       "t": "TBSラジオ「TALK ABOUT」\nKAIRYU 生出演（22:00〜23:30）／ゲスト 竹下☆ぱらだいす",
-      "img": [],
+      "img": [
+        "images/2026-12-12-e788.jpg",
+        "images/2026-12-12-e788-2.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
@@ -14954,6 +14957,18 @@
         {
           "name": "TALK ABOUT公式X",
           "url": "https://x.com/radio_talkabout/status/2129231081815847066"
+        },
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2131753882716131523"
+        },
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2131768785946472842"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2132041754295882039"
         }
       ],
       "m": [
@@ -15063,6 +15078,24 @@
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2130271635622244680"
+        }
+      ]
+    },
+    {
+      "id": "e794",
+      "d": "2026-12-18",
+      "e": null,
+      "k": [
+        "配信"
+      ],
+      "t": "YouTube「MAZZEL ROOM」\nクリスマスパーティー2026 生配信（20:00〜）",
+      "img": [
+        "images/2026-12-18-e794.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2131732047874195550"
         }
       ]
     }
