@@ -10817,7 +10817,15 @@
         "ライブ"
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nレクザムホール・大ホール",
-      "img": []
+      "img": [
+        "images/2026-12-15-e554.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2132796739073826922"
+        }
+      ]
     },
     {
       "id": "e555",
@@ -15120,6 +15128,28 @@
       ],
       "m": [
         "KAIRYU"
+      ]
+    },
+    {
+      "id": "e796",
+      "d": "2027-04-04",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "「CENTRAL27 Curated by THE FIRST TAKE」\n横浜・みなとみらい（4月4日出演）",
+      "img": [
+        "images/2027-04-04-e796.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/live/5811/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2132641796979122292"
+        }
       ]
     }
   ]
