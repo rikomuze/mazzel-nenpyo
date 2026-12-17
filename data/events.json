@@ -15168,11 +15168,17 @@
         "出演"
       ],
       "t": "日本テレビ「ZIP!」\n「買いドキッ!?」NAOYA 出演（5:50〜9:00）",
-      "img": [],
+      "img": [
+        "images/2026-12-17-e797.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2133117454054502866"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2133428250227695893"
         }
       ],
       "m": [
@@ -15199,6 +15205,53 @@
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2133051662176784438"
         }
+      ]
+    },
+    {
+      "id": "e799",
+      "d": "2027-05-01",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "「JAPAN JAM 2027」\n千葉市蘇我スポーツ公園",
+      "img": [
+        "images/2027-05-01-e799.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/live/5818/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2133409646589440210"
+        }
+      ]
+    },
+    {
+      "id": "e800",
+      "d": "2026-12-17",
+      "e": null,
+      "k": [
+        "その他"
+      ],
+      "t": "映画『アベンジャーズ／ドゥームズデイ』公開前夜祭\nKAIRYU・SEITO・HAYATO 登壇／東京ミッドタウン日比谷 ステップ広場",
+      "img": [],
+      "src": [
+        {
+          "name": "音楽ナタリー",
+          "url": "https://natalie.mu/music/news/703248"
+        },
+        {
+          "name": "モデルプレス",
+          "url": "https://mdpr.jp/cinema/detail/4895117"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "SEITO",
+        "HAYATO"
       ]
     }
   ]
