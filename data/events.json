@@ -15237,7 +15237,11 @@
         "その他"
       ],
       "t": "映画『アベンジャーズ／ドゥームズデイ』公開前夜祭\nKAIRYU・SEITO・HAYATO 登壇／東京ミッドタウン日比谷 ステップ広場",
-      "img": [],
+      "img": [
+        "images/2026-12-17-e800.jpg",
+        "images/2026-12-17-e800-2.jpg",
+        "images/2026-12-17-e800-3.jpg"
+      ],
       "src": [
         {
           "name": "音楽ナタリー",
@@ -15246,12 +15250,62 @@
         {
           "name": "モデルプレス",
           "url": "https://mdpr.jp/cinema/detail/4895117"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2133789403378299102"
         }
       ],
       "m": [
         "KAIRYU",
         "SEITO",
         "HAYATO"
+      ]
+    },
+    {
+      "id": "e801",
+      "d": "2026-12-28",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～」\n17:30〜22:54／特別企画「マイケル・ジャクソンSPステージ」RAN・SEITO・RYUKI・TAKUTO 出演",
+      "img": [
+        "images/2026-12-28-e801.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/media/5821/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2133715893746364809"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/musicday_ntv/status/2133653709376950460"
+        }
+      ]
+    },
+    {
+      "id": "e802",
+      "d": "2027-01-03",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "テレビ東京「プレミアMelodiX! 年始SP」\n23:45〜25:15／「Touch」披露",
+      "img": [],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/media/5823/"
+        },
+        {
+          "name": "番組公式",
+          "url": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/"
+        }
       ]
     }
   ]
