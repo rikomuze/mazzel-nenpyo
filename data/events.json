@@ -15135,7 +15135,10 @@
         "出演"
       ],
       "t": "TBSラジオ「TALK ABOUT」\nKAIRYU 生出演（22:00〜23:30）／ゲスト KO1KEYZ DAIKI・YURA",
-      "img": [],
+      "img": [
+        "images/2026-12-19-e795.jpg",
+        "images/2026-12-19-e795-2.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
@@ -15144,6 +15147,14 @@
         {
           "name": "TALK ABOUT公式X",
           "url": "https://x.com/radio_talkabout/status/2131767887220392058"
+        },
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2134301724609495164"
+        },
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2134303650541719943"
         }
       ],
       "m": [
@@ -15322,6 +15333,53 @@
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2134113003377455570"
         }
+      ]
+    },
+    {
+      "id": "e803",
+      "d": "2026-12-19",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「Get Up And Dance -from MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”-」公開\nYouTube（2026年6月7日 国立代々木競技場 第一体育館のライブ映像）",
+      "img": [
+        "images/2026-12-19-e803.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134257440577180124"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/vd4_d5r0OIQ"
+        }
+      ]
+    },
+    {
+      "id": "e804",
+      "d": "2026-12-26",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TBSラジオ「TALK ABOUT」\nKAIRYU 生出演（22:00〜23:30）／ゲスト RAN・RYUKI",
+      "img": [],
+      "src": [
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2134301068196815007"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134591006238757154"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RAN",
+        "RYUKI"
       ]
     }
   ]
