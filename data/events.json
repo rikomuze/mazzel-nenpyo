@@ -10853,7 +10853,15 @@
         "ライブ"
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nアクトシティ浜松 大ホール",
-      "img": []
+      "img": [
+        "images/2026-12-21-e556.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134970549914960226"
+        }
+      ]
     },
     {
       "id": "e557",
@@ -15380,6 +15388,42 @@
         "KAIRYU",
         "RAN",
         "RYUKI"
+      ]
+    },
+    {
+      "id": "e805",
+      "d": "2026-12-25",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン2 第4回 FOD配信（12:00〜）",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134826518715285790"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2134234883316920683"
+        }
+      ]
+    },
+    {
+      "id": "e806",
+      "d": "2026-12-25",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MTV JAPAN「MTV VMAJ 2026 -Behind The Scenes- Vol.1」\n16:00〜16:30",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134826518715285790"
+        }
       ]
     }
   ]
