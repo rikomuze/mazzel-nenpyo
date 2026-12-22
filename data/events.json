@@ -10853,7 +10853,15 @@
         "ライブ"
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\nアクトシティ浜松 大ホール",
-      "img": []
+      "img": [
+        "images/2026-12-21-e556.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134970549914960226"
+        }
+      ]
     },
     {
       "id": "e557",
@@ -10862,8 +10870,16 @@
       "k": [
         "ライブ"
       ],
-      "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n熊本城ホール メインホール",
-      "img": []
+      "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n熊本城ホール メインホール／一部YouTube生配信（17:50〜）",
+      "img": [
+        "images/2026-12-23-e557.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2133913190128042247"
+        }
+      ]
     },
     {
       "id": "e646",
@@ -15106,12 +15122,16 @@
       ],
       "t": "YouTube「MAZZEL ROOM」\nクリスマスパーティー2026 生配信（20:00〜）",
       "img": [
-        "images/2026-12-18-e794.jpg"
+        "images/2026-12-18-e794-after.jpg"
       ],
       "src": [
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2131732047874195550"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2133910880912027772"
         }
       ]
     },
@@ -15123,7 +15143,10 @@
         "出演"
       ],
       "t": "TBSラジオ「TALK ABOUT」\nKAIRYU 生出演（22:00〜23:30）／ゲスト KO1KEYZ DAIKI・YURA",
-      "img": [],
+      "img": [
+        "images/2026-12-19-e795.jpg",
+        "images/2026-12-19-e795-2.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
@@ -15132,6 +15155,14 @@
         {
           "name": "TALK ABOUT公式X",
           "url": "https://x.com/radio_talkabout/status/2131767887220392058"
+        },
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2134301724609495164"
+        },
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2134303650541719943"
         }
       ],
       "m": [
@@ -15237,7 +15268,11 @@
         "その他"
       ],
       "t": "映画『アベンジャーズ／ドゥームズデイ』公開前夜祭\nKAIRYU・SEITO・HAYATO 登壇／東京ミッドタウン日比谷 ステップ広場",
-      "img": [],
+      "img": [
+        "images/2026-12-17-e800.jpg",
+        "images/2026-12-17-e800-2.jpg",
+        "images/2026-12-17-e800-3.jpg"
+      ],
       "src": [
         {
           "name": "音楽ナタリー",
@@ -15246,12 +15281,149 @@
         {
           "name": "モデルプレス",
           "url": "https://mdpr.jp/cinema/detail/4895117"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2133789403378299102"
         }
       ],
       "m": [
         "KAIRYU",
         "SEITO",
         "HAYATO"
+      ]
+    },
+    {
+      "id": "e801",
+      "d": "2026-12-28",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "日本テレビ「発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～」\n17:30〜22:54／特別企画「マイケル・ジャクソンSPステージ」RAN・SEITO・RYUKI・TAKUTO 出演",
+      "img": [
+        "images/2026-12-28-e801.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/media/5821/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2133715893746364809"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/musicday_ntv/status/2133653709376950460"
+        }
+      ]
+    },
+    {
+      "id": "e802",
+      "d": "2027-01-03",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "テレビ東京「プレミアMelodiX! 年始SP」\n23:45〜25:15／「Touch」披露",
+      "img": [],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/media/5823/"
+        },
+        {
+          "name": "番組公式",
+          "url": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134113003377455570"
+        }
+      ]
+    },
+    {
+      "id": "e803",
+      "d": "2026-12-19",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「Get Up And Dance -from MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”-」公開\nYouTube（2026年6月7日 国立代々木競技場 第一体育館のライブ映像）",
+      "img": [
+        "images/2026-12-19-e803.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134257440577180124"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/vd4_d5r0OIQ"
+        }
+      ]
+    },
+    {
+      "id": "e804",
+      "d": "2026-12-26",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TBSラジオ「TALK ABOUT」\nKAIRYU 生出演（22:00〜23:30）／ゲスト RAN・RYUKI",
+      "img": [],
+      "src": [
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2134301068196815007"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134591006238757154"
+        }
+      ],
+      "m": [
+        "KAIRYU",
+        "RAN",
+        "RYUKI"
+      ]
+    },
+    {
+      "id": "e805",
+      "d": "2026-12-25",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン2 第4回 FOD配信（12:00〜）",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134826518715285790"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2134234883316920683"
+        }
+      ]
+    },
+    {
+      "id": "e806",
+      "d": "2026-12-25",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "MTV JAPAN「MTV VMAJ 2026 -Behind The Scenes- Vol.1」\n16:00〜16:30",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134826518715285790"
+        }
       ]
     }
   ]
