@@ -10872,9 +10872,18 @@
       ],
       "t": "MAZZEL 2nd Fan Meeting -Play at the MUZEUM Vol.2-\n熊本城ホール メインホール／一部YouTube生配信（17:50〜）",
       "img": [
-        "images/2026-12-23-e557.jpg"
+        "images/2026-12-23-e557-after.jpg",
+        "images/2026-12-23-e557-after-2.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2135680444419195200"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2135691914892435851"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2133913190128042247"
@@ -15397,8 +15406,10 @@
       "k": [
         "出演"
       ],
-      "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン2 第4回 FOD配信（12:00〜）",
-      "img": [],
+      "t": "フジテレビ「MAZZEL DUO MISSION」\nシーズン2 第4回 FOD配信（12:00〜）／KAIRYU＆RAN（ビリヤード）・RYUKI＆EIKI（ピックルボール）",
+      "img": [
+        "images/2026-12-25-e805.jpg"
+      ],
       "src": [
         {
           "name": "公式X",
@@ -15407,6 +15418,10 @@
         {
           "name": "FOD（X）",
           "url": "https://x.com/fujitvplus/status/2134234883316920683"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2135556167611134084"
         }
       ]
     },
@@ -15423,6 +15438,186 @@
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2134826518715285790"
+        }
+      ]
+    },
+    {
+      "id": "e807",
+      "d": "2026-12-31",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TBS「CDTVライブ！ライブ！年越しカウントダウン Fes. 2026→2027」\n23:45〜29:00",
+      "img": [],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/media/5829/"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2134997327802769910"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/TBSCDTV/status/2134999366046003578"
+        }
+      ]
+    },
+    {
+      "id": "e808",
+      "d": "2027-05-04",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "FINAL MISSION: MAZZEL DOME TOUR 2027\nバンテリンドーム ナゴヤ DAY1",
+      "img": [
+        "images/2027-05-04-e808.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/news/5832/"
+        },
+        {
+          "name": "ツアー公式サイト",
+          "url": "https://mazzel.tokyo/tour/final_mission"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2135669049594175818"
+        }
+      ]
+    },
+    {
+      "id": "e809",
+      "d": "2027-05-05",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "FINAL MISSION: MAZZEL DOME TOUR 2027\nバンテリンドーム ナゴヤ DAY2",
+      "img": [
+        "images/2027-05-04-e808.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/news/5832/"
+        },
+        {
+          "name": "ツアー公式サイト",
+          "url": "https://mazzel.tokyo/tour/final_mission"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2135669049594175818"
+        }
+      ]
+    },
+    {
+      "id": "e810",
+      "d": "2027-05-19",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "FINAL MISSION: MAZZEL DOME TOUR 2027\n東京ドーム DAY1",
+      "img": [
+        "images/2027-05-04-e808.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/news/5832/"
+        },
+        {
+          "name": "ツアー公式サイト",
+          "url": "https://mazzel.tokyo/tour/final_mission"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2135669049594175818"
+        }
+      ]
+    },
+    {
+      "id": "e811",
+      "d": "2027-05-20",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "FINAL MISSION: MAZZEL DOME TOUR 2027\n東京ドーム DAY2",
+      "img": [
+        "images/2027-05-04-e808.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/news/5832/"
+        },
+        {
+          "name": "ツアー公式サイト",
+          "url": "https://mazzel.tokyo/tour/final_mission"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2135669049594175818"
+        }
+      ]
+    },
+    {
+      "id": "e812",
+      "d": "2027-06-05",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "FINAL MISSION: MAZZEL DOME TOUR 2027\n京セラドーム大阪 DAY1",
+      "img": [
+        "images/2027-05-04-e808.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/news/5832/"
+        },
+        {
+          "name": "ツアー公式サイト",
+          "url": "https://mazzel.tokyo/tour/final_mission"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2135669049594175818"
+        }
+      ]
+    },
+    {
+      "id": "e813",
+      "d": "2027-06-06",
+      "e": null,
+      "k": [
+        "ライブ"
+      ],
+      "t": "FINAL MISSION: MAZZEL DOME TOUR 2027\n京セラドーム大阪 DAY2",
+      "img": [
+        "images/2027-05-04-e808.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式",
+          "url": "https://mazzel.tokyo/news/5832/"
+        },
+        {
+          "name": "ツアー公式サイト",
+          "url": "https://mazzel.tokyo/tour/final_mission"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2135669049594175818"
         }
       ]
     }
