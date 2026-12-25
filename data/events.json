@@ -12880,9 +12880,15 @@
       "k": [
         "出演"
       ],
-      "t": "テレビ朝日「ミュージックステーション SUPERLIVE 2026」\n16:30〜23:10",
-      "img": [],
+      "t": "テレビ朝日「ミュージックステーション SUPERLIVE 2026」\n16:30〜23:10／「Touch」披露",
+      "img": [
+        "images/2026-12-25-e689.jpg"
+      ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2136375860924211308"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2126298493539250515"
@@ -15640,6 +15646,28 @@
         {
           "name": "YouTube",
           "url": "https://youtu.be/V1GT8pbx2eE"
+        }
+      ]
+    },
+    {
+      "id": "e815",
+      "d": "2026-12-25",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「Touch -from BMSG FES'26-」公開\nYouTube（11:00公開）",
+      "img": [
+        "images/2026-12-25-e815.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2136281021268041945"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/HVLX7DK2z1c"
         }
       ]
     }
