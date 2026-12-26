@@ -10899,9 +10899,13 @@
       ],
       "t": "「COUNTDOWN JAPAN 26/27」/ 幕張メッセ",
       "img": [
-        "images/2026-12-26-e646.jpg"
+        "images/2026-12-26-e646-after.jpg"
       ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2136746361982988451"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2110212984115171808"
@@ -12984,7 +12988,9 @@
         "出演"
       ],
       "t": "MTV JAPAN「BMSG FES'26 Special -Backstage Interview-」初回放送\n15:30〜16:00",
-      "img": [],
+      "img": [
+        "images/2026-12-28-e694.jpg"
+      ],
       "src": [
         {
           "name": "MTV JAPAN",
@@ -12993,6 +12999,10 @@
         {
           "name": "MTV JAPAN公式X",
           "url": "https://x.com/MTV_JAPAN/status/2127236176637526252"
+        },
+        {
+          "name": "MTV JAPAN公式X",
+          "url": "https://x.com/MTV_JAPAN/status/2136658275575689490"
         }
       ]
     },
@@ -15669,6 +15679,47 @@
           "name": "YouTube",
           "url": "https://youtu.be/HVLX7DK2z1c"
         }
+      ]
+    },
+    {
+      "id": "e816",
+      "d": "2026-12-26",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "SEITO 25歳の誕生日",
+      "img": [
+        "images/2026-12-26-e816.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2136477068590489877"
+        }
+      ],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e817",
+      "d": "2026-12-30",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "NHK-FM「ミュージックライン」\n紅白SP 2時間拡大版（21:15〜）／NAOYA・RAN 出演",
+      "img": [],
+      "src": [
+        {
+          "name": "NHK MUSIC公式X",
+          "url": "https://x.com/nhk_musicjp/status/2136380182734963196"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "RAN"
       ]
     }
   ]
