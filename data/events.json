@@ -15332,7 +15332,9 @@
       ],
       "t": "日本テレビ「発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～」\n17:30〜22:54／特別企画「マイケル・ジャクソンSPステージ」RAN・SEITO・RYUKI・TAKUTO 出演",
       "img": [
-        "images/2026-12-28-e801.jpg"
+        "images/2026-12-28-e801-after.jpg",
+        "images/2026-12-28-e801-after-2.jpg",
+        "images/2026-12-28-e801-after-3.jpg"
       ],
       "src": [
         {
@@ -15346,6 +15348,18 @@
         {
           "name": "番組公式X",
           "url": "https://x.com/musicday_ntv/status/2133653709376950460"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137480773330727142"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/musicday_ntv/status/2137474582982599005"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/musicday_ntv/status/2137498610413830633"
         }
       ]
     },
@@ -15731,6 +15745,73 @@
       "m": [
         "NAOYA",
         "RAN"
+      ]
+    },
+    {
+      "id": "e818",
+      "d": "2026-12-28",
+      "e": null,
+      "k": [
+        "配信"
+      ],
+      "t": "FOD「有野屋書店 2号店」\n第4回 12:00配信開始／EIKI 副店長／ゲスト 髙橋大翔",
+      "img": [
+        "images/2026-12-28-e818.jpg",
+        "images/2026-12-28-e818-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137388923282473391"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2137383783519359318"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e819",
+      "d": "2026-12-28",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「BANQUET BANG -from MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”-」公開\nYouTube（2026年6月7日 国立代々木競技場 第一体育館のライブ映像）",
+      "img": [
+        "images/2026-12-28-e819.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137458782133277129"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/KlvNhm6oF3Q"
+        }
+      ]
+    },
+    {
+      "id": "e820",
+      "d": "2027-01-02",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TBSラジオ「TALK ABOUT」\nKAIRYU 出演（22:00〜23:30）",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137417345916445049"
+        }
+      ],
+      "m": [
+        "KAIRYU"
       ]
     }
   ]
