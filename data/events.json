@@ -15334,7 +15334,8 @@
       "img": [
         "images/2026-12-28-e801-after.jpg",
         "images/2026-12-28-e801-after-2.jpg",
-        "images/2026-12-28-e801-after-3.jpg"
+        "images/2026-12-28-e801-after-3.jpg",
+        "images/2026-12-28-e801-after-4.jpg"
       ],
       "src": [
         {
@@ -15360,6 +15361,10 @@
         {
           "name": "番組公式X",
           "url": "https://x.com/musicday_ntv/status/2137498610413830633"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137516054834545082"
         }
       ]
     },
