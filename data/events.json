@@ -15740,11 +15740,19 @@
         "出演"
       ],
       "t": "NHK-FM「ミュージックライン」\n紅白SP 2時間拡大版（21:15〜）／NAOYA・RAN 出演",
-      "img": [],
+      "img": [
+        "images/2026-12-30-e817.jpg",
+        "images/2026-12-30-e817-2.jpg",
+        "images/2026-12-30-e817-3.jpg"
+      ],
       "src": [
         {
           "name": "NHK MUSIC公式X",
           "url": "https://x.com/nhk_musicjp/status/2136380182734963196"
+        },
+        {
+          "name": "NHK MUSIC公式X",
+          "url": "https://x.com/nhk_musicjp/status/2138278946827567532"
         }
       ],
       "m": [
