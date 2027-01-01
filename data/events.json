@@ -15494,8 +15494,11 @@
       "k": [
         "出演"
       ],
-      "t": "TBS「CDTVライブ！ライブ！年越しカウントダウン Fes. 2026→2027」\n23:45〜29:00",
-      "img": [],
+      "t": "TBS「CDTVライブ！ライブ！年越しカウントダウン Fes. 2026→2027」\n23:45〜29:00／「Touch」披露",
+      "img": [
+        "images/2026-12-31-e807.jpg",
+        "images/2026-12-31-e807-2.jpg"
+      ],
       "src": [
         {
           "name": "公式",
@@ -15508,6 +15511,14 @@
         {
           "name": "番組公式X",
           "url": "https://x.com/TBSCDTV/status/2134999366046003578"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2138792732693024902"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/TBSCDTV/status/2138697443864965211"
         }
       ]
     },
@@ -15825,6 +15836,29 @@
       ],
       "m": [
         "KAIRYU"
+      ]
+    },
+    {
+      "id": "e821",
+      "d": "2027-01-01",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "HAYATO 22歳の誕生日",
+      "img": [
+        "images/2027-01-01-e821.jpg",
+        "images/2027-01-01-e821-2.jpg",
+        "images/2027-01-01-e821-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2138651475727565079"
+        }
+      ],
+      "m": [
+        "HAYATO"
       ]
     }
   ]
