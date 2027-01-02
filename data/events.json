@@ -10899,12 +10899,21 @@
       ],
       "t": "「COUNTDOWN JAPAN 26/27」/ 幕張メッセ",
       "img": [
-        "images/2026-12-26-e646.jpg"
+        "images/2026-12-26-e646-after.jpg",
+        "images/2026-12-26-e646-after-2.jpg"
       ],
       "src": [
         {
           "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2136746361982988451"
+        },
+        {
+          "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2110212984115171808"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137127751236940227"
         }
       ]
     },
@@ -12880,9 +12889,15 @@
       "k": [
         "出演"
       ],
-      "t": "テレビ朝日「ミュージックステーション SUPERLIVE 2026」\n16:30〜23:10",
-      "img": [],
+      "t": "テレビ朝日「ミュージックステーション SUPERLIVE 2026」\n16:30〜23:10／「Touch」披露",
+      "img": [
+        "images/2026-12-25-e689.jpg"
+      ],
       "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2136375860924211308"
+        },
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2126298493539250515"
@@ -12978,7 +12993,9 @@
         "出演"
       ],
       "t": "MTV JAPAN「BMSG FES'26 Special -Backstage Interview-」初回放送\n15:30〜16:00",
-      "img": [],
+      "img": [
+        "images/2026-12-28-e694.jpg"
+      ],
       "src": [
         {
           "name": "MTV JAPAN",
@@ -12987,6 +13004,10 @@
         {
           "name": "MTV JAPAN公式X",
           "url": "https://x.com/MTV_JAPAN/status/2127236176637526252"
+        },
+        {
+          "name": "MTV JAPAN公式X",
+          "url": "https://x.com/MTV_JAPAN/status/2136658275575689490"
         }
       ]
     },
@@ -15311,7 +15332,10 @@
       ],
       "t": "日本テレビ「発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～」\n17:30〜22:54／特別企画「マイケル・ジャクソンSPステージ」RAN・SEITO・RYUKI・TAKUTO 出演",
       "img": [
-        "images/2026-12-28-e801.jpg"
+        "images/2026-12-28-e801-after.jpg",
+        "images/2026-12-28-e801-after-2.jpg",
+        "images/2026-12-28-e801-after-3.jpg",
+        "images/2026-12-28-e801-after-4.jpg"
       ],
       "src": [
         {
@@ -15325,6 +15349,22 @@
         {
           "name": "番組公式X",
           "url": "https://x.com/musicday_ntv/status/2133653709376950460"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137480773330727142"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/musicday_ntv/status/2137474582982599005"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/musicday_ntv/status/2137498610413830633"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137516054834545082"
         }
       ]
     },
@@ -15382,7 +15422,9 @@
         "出演"
       ],
       "t": "TBSラジオ「TALK ABOUT」\nKAIRYU 生出演（22:00〜23:30）／ゲスト RAN・RYUKI",
-      "img": [],
+      "img": [
+        "images/2026-12-26-e804.jpg"
+      ],
       "src": [
         {
           "name": "TALK ABOUT公式X",
@@ -15391,6 +15433,10 @@
         {
           "name": "公式X",
           "url": "https://x.com/mazzel_official/status/2134591006238757154"
+        },
+        {
+          "name": "TALK ABOUT公式X",
+          "url": "https://x.com/radio_talkabout/status/2136841009359380806"
         }
       ],
       "m": [
@@ -15448,8 +15494,11 @@
       "k": [
         "出演"
       ],
-      "t": "TBS「CDTVライブ！ライブ！年越しカウントダウン Fes. 2026→2027」\n23:45〜29:00",
-      "img": [],
+      "t": "TBS「CDTVライブ！ライブ！年越しカウントダウン Fes. 2026→2027」\n23:45〜29:00／「Touch」披露",
+      "img": [
+        "images/2026-12-31-e807.jpg",
+        "images/2026-12-31-e807-2.jpg"
+      ],
       "src": [
         {
           "name": "公式",
@@ -15462,6 +15511,14 @@
         {
           "name": "番組公式X",
           "url": "https://x.com/TBSCDTV/status/2134999366046003578"
+        },
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2138792732693024902"
+        },
+        {
+          "name": "番組公式X",
+          "url": "https://x.com/TBSCDTV/status/2138697443864965211"
         }
       ]
     },
@@ -15640,6 +15697,189 @@
         {
           "name": "YouTube",
           "url": "https://youtu.be/V1GT8pbx2eE"
+        }
+      ]
+    },
+    {
+      "id": "e815",
+      "d": "2026-12-25",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「Touch -from BMSG FES'26-」公開\nYouTube（11:00公開）",
+      "img": [
+        "images/2026-12-25-e815.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2136281021268041945"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/HVLX7DK2z1c"
+        }
+      ]
+    },
+    {
+      "id": "e816",
+      "d": "2026-12-26",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "SEITO 25歳の誕生日",
+      "img": [
+        "images/2026-12-26-e816.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2136477068590489877"
+        }
+      ],
+      "m": [
+        "SEITO"
+      ]
+    },
+    {
+      "id": "e817",
+      "d": "2026-12-30",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "NHK-FM「ミュージックライン」\n紅白SP 2時間拡大版（21:15〜）／NAOYA・RAN 出演",
+      "img": [
+        "images/2026-12-30-e817.jpg",
+        "images/2026-12-30-e817-2.jpg",
+        "images/2026-12-30-e817-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "NHK MUSIC公式X",
+          "url": "https://x.com/nhk_musicjp/status/2136380182734963196"
+        },
+        {
+          "name": "NHK MUSIC公式X",
+          "url": "https://x.com/nhk_musicjp/status/2138278946827567532"
+        }
+      ],
+      "m": [
+        "NAOYA",
+        "RAN"
+      ]
+    },
+    {
+      "id": "e818",
+      "d": "2026-12-28",
+      "e": null,
+      "k": [
+        "配信"
+      ],
+      "t": "FOD「有野屋書店 2号店」\n第4回 12:00配信開始／EIKI 副店長／ゲスト 髙橋大翔",
+      "img": [
+        "images/2026-12-28-e818.jpg",
+        "images/2026-12-28-e818-2.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137388923282473391"
+        },
+        {
+          "name": "FOD（X）",
+          "url": "https://x.com/fujitvplus/status/2137383783519359318"
+        }
+      ],
+      "m": [
+        "EIKI"
+      ]
+    },
+    {
+      "id": "e819",
+      "d": "2026-12-28",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「BANQUET BANG -from MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”-」公開\nYouTube（2026年6月7日 国立代々木競技場 第一体育館のライブ映像）",
+      "img": [
+        "images/2026-12-28-e819.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137458782133277129"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/KlvNhm6oF3Q"
+        }
+      ]
+    },
+    {
+      "id": "e820",
+      "d": "2027-01-02",
+      "e": null,
+      "k": [
+        "出演"
+      ],
+      "t": "TBSラジオ「TALK ABOUT」\nKAIRYU 出演（22:00〜23:30）",
+      "img": [],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2137417345916445049"
+        }
+      ],
+      "m": [
+        "KAIRYU"
+      ]
+    },
+    {
+      "id": "e821",
+      "d": "2027-01-01",
+      "e": null,
+      "k": [
+        "記念日"
+      ],
+      "t": "HAYATO 22歳の誕生日",
+      "img": [
+        "images/2027-01-01-e821.jpg",
+        "images/2027-01-01-e821-2.jpg",
+        "images/2027-01-01-e821-3.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2138651475727565079"
+        }
+      ],
+      "m": [
+        "HAYATO"
+      ]
+    },
+    {
+      "id": "e822",
+      "d": "2027-01-01",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「T.O.P -from MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”-」公開\nYouTube（2026年6月7日 国立代々木競技場 第一体育館のライブ映像）",
+      "img": [
+        "images/2027-01-01-e822.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2138968498483147200"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/TLapljXxuQ4"
         }
       ]
     }
