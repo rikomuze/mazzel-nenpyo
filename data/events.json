@@ -15860,6 +15860,28 @@
       "m": [
         "HAYATO"
       ]
+    },
+    {
+      "id": "e822",
+      "d": "2027-01-01",
+      "e": null,
+      "k": [
+        "MV"
+      ],
+      "t": "「T.O.P -from MAZZEL 1st Arena Tour 2026 “Shall we hit the Banquet?”-」公開\nYouTube（2026年6月7日 国立代々木競技場 第一体育館のライブ映像）",
+      "img": [
+        "images/2027-01-01-e822.jpg"
+      ],
+      "src": [
+        {
+          "name": "公式X",
+          "url": "https://x.com/mazzel_official/status/2138968498483147200"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/TLapljXxuQ4"
+        }
+      ]
     }
   ]
 }
